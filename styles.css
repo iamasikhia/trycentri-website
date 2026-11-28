@@ -1787,3 +1787,12 @@ em.upright { font-style: normal; }
 .sessions-title { margin: 20px 0 18px; font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 4vw, 60px); line-height: 1.05; letter-spacing: -0.015em; }
 .sessions-title em { color: var(--accent); }
 .sessions-text { margin: 0; max-width: 520px; font-size: 17px; color: var(--ink-soft); }
+
+/* Business Brain: smaller visual, less empty space */
+@media (min-width: 961px) {
+  .brain-stage { max-width: 420px; }
+  .brain-visual { gap: 20px; }
+  .brain-grid { align-items: start; }
+  .brain .section-head { margin-bottom: 36px; }
+  .brain-steps li:first-child { padding-top: 8px; }
+}
