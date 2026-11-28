@@ -1,0 +1,52 @@
+{
+  "redirects": [
+    {
+      "source": "/playground/",
+      "destination": "/playground",
+      "permanent": false
+    },
+    {
+      "source": "/sign-up",
+      "destination": "https://playground.centriai.com/sign-up",
+      "permanent": false
+    },
+    {
+      "source": "/sign-in",
+      "destination": "https://playground.centriai.com/sign-in",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/playground",
+      "destination": "https://playground.centriai.com/site"
+    },
+    {
+      "source": "/site/:path*",
+      "destination": "https://playground.centriai.com/site/:path*"
+    },
+    {
+      "source": "/_next/:path*",
+      "destination": "https://playground.centriai.com/_next/:path*"
+    },
+    {
+      "source": "/centri-tile.svg",
+      "destination": "https://playground.centriai.com/centri-tile.svg"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/playground",
+      "headers": [
+        {
+          "key": "Vercel-CDN-Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "CDN-Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ]
+}
