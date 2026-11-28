@@ -1796,3 +1796,7 @@ em.upright { font-style: normal; }
   .brain .section-head { margin-bottom: 36px; }
   .brain-steps li:first-child { padding-top: 8px; }
 }
+
+/* Enablement: workshop topics */
+.svc .chips-label { margin: 24px 0 12px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.chips-topics li { border-color: var(--accent); color: var(--accent); }
