@@ -1784,3 +1784,6 @@ em.upright { font-style: normal; }
 .closing-link { color: var(--paper); font-size: 15px; text-decoration: underline; text-underline-offset: 4px; opacity: .85; }
 .closing-link:hover { opacity: 1; }
 @media (max-width: 760px) { .closing-actions { width: 100%; flex-direction: column; } .closing-actions .btn { width: 100%; } }
+.sessions-title { margin: 20px 0 18px; font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 4vw, 60px); line-height: 1.05; letter-spacing: -0.015em; }
+.sessions-title em { color: var(--accent); }
+.sessions-text { margin: 0; max-width: 520px; font-size: 17px; color: var(--ink-soft); }
