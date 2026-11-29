@@ -38,7 +38,8 @@ async function notify(row) {
   const html = `<h2>New free AI session sign-up</h2>
     <p><strong>Email:</strong> ${escapeHtml(row.email)}</p>
     <p><strong>Industry:</strong> ${escapeHtml(row.industry)}</p>
-    <p><strong>Wants to use AI in:</strong> ${escapeHtml(row.areas.join(', '))}</p>`;
+    <p><strong>Wants to use AI in:</strong> ${escapeHtml(row.areas.join(', '))}</p>
+    <p><strong>Wants from the session:</strong> ${row.goals ? escapeHtml(row.goals).replace(/\n/g, '<br>') : '-'}</p>`;
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
@@ -61,7 +62,8 @@ module.exports = async (req, res) => {
   if (!INDUSTRIES.includes(industry)) return res.status(400).json({ ok: false, error: 'Please choose your industry.' });
   if (!areas.length) return res.status(400).json({ ok: false, error: 'Please pick at least one area.' });
 
-  const row = { email, industry, areas, source: 'website', user_agent: String(req.headers['user-agent'] || '').slice(0, 300) };
+  const goals = String(body.goals || '').trim().slice(0, 1000) || null;
+  const row = { email, industry, areas, goals, source: 'website', user_agent: String(req.headers['user-agent'] || '').slice(0, 300) };
   const [saved, mailed] = await Promise.allSettled([store(row), notify(row)]);
   if (saved.status === 'rejected') console.error('session-signup store failed:', saved.reason?.message);
   if (mailed.status === 'rejected') console.error('session-signup email failed:', mailed.reason?.message);

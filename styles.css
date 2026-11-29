@@ -1833,3 +1833,6 @@ body.modal-open { overflow: hidden; }
 .modal { max-width: calc(100vw - 32px); margin: auto; }
 @media (max-width: 760px) { .sm-options span { padding: 7px 12px; font-size: 13.5px; } }
 .sm-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.sm-field > span em { font-style: normal; font-weight: 400; color: var(--muted); }
+.sm-field textarea { width: 100%; padding: 12px 14px; font: inherit; font-size: 15px; line-height: 1.5; color: var(--ink); background: #fbf8f1; border: 1px solid var(--rule); border-radius: 0; outline: none; resize: vertical; }
+.sm-field textarea:focus { border-color: var(--ink); }

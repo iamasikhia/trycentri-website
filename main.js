@@ -370,7 +370,8 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
     if (!areas.length) return showError('Please pick at least one area.');
     err.hidden = true;
     submit.disabled = true; submit.textContent = 'Sending…';
-    const payload = { email, industry, areas, website: form.website ? form.website.value : '' };
+    const goals = form.goals.value.trim();
+    const payload = { email, industry, areas, goals, website: form.website ? form.website.value : '' };
     const success = () => { form.hidden = true; done.hidden = false; form.reset(); };
     try {
       // 1. Our backend: saves to Supabase and emails the team
@@ -383,12 +384,12 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
       try {
         // 2. Backup: email-only form service
         const res = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ email, industry, areas: areas.join(', '), _subject: 'Free AI session sign-up', _template: 'table', _captcha: 'false' }) });
+          body: JSON.stringify({ email, industry, areas: areas.join(', '), goals: goals || '-', _subject: 'Free AI session sign-up', _template: 'table', _captcha: 'false' }) });
         if (!res.ok) throw new Error(res.status);
         success();
       } catch (_) {
         // 3. Last resort: open the visitor's email app
-        const body = `Email: ${email}\nIndustry: ${industry}\nAreas: ${areas.join(', ')}`;
+        const body = `Email: ${email}\nIndustry: ${industry}\nAreas: ${areas.join(', ')}\nWants from the session: ${goals || '-'}`;
         location.href = `mailto:paul@centriai.com?subject=${encodeURIComponent('Free AI session sign-up')}&body=${encodeURIComponent(body)}`;
       }
     } finally {
