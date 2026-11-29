@@ -333,3 +333,53 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
     tio.observe(p);
   });
 }
+
+// Free AI session sign-up modal
+(() => {
+  const modal = document.getElementById('session-modal');
+  if (!modal || typeof modal.showModal !== 'function') return; // old browsers keep the mailto link
+  const form = modal.querySelector('.sm-form');
+  const done = modal.querySelector('.sm-done');
+  const err = modal.querySelector('.sm-error');
+  const submit = modal.querySelector('.sm-submit');
+  const ENDPOINT = 'https://formsubmit.co/ajax/paul@centriai.com';
+
+  const open = e => {
+    e.preventDefault();
+    form.hidden = false; done.hidden = true; err.hidden = true;
+    modal.showModal();
+    document.body.classList.add('modal-open');
+    if (lenis) lenis.stop();
+    setTimeout(() => form.querySelector('input[type="email"]').focus(), 50);
+  };
+  const close = () => modal.close();
+  modal.addEventListener('close', () => { document.body.classList.remove('modal-open'); if (lenis) lenis.start(); });
+  document.querySelectorAll('[data-session]').forEach(a => a.addEventListener('click', open));
+  modal.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', close));
+  modal.addEventListener('click', e => { if (e.target === modal) close(); });
+
+  const showError = msg => { err.textContent = msg; err.hidden = false; };
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const email = form.email.value.trim();
+    const industry = (form.querySelector('input[name="industry"]:checked') || {}).value;
+    const areas = [...form.querySelectorAll('input[name="areas"]:checked')].map(i => i.value);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showError('Please enter a valid email address.');
+    if (!industry) return showError('Please choose your industry.');
+    if (!areas.length) return showError('Please pick at least one area.');
+    err.hidden = true;
+    submit.disabled = true; submit.textContent = 'Sending…';
+    const data = { email, industry, areas: areas.join(', '), _subject: 'Free AI session sign-up', _template: 'table', _captcha: 'false' };
+    try {
+      const res = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+      if (!res.ok) throw new Error(res.status);
+      form.hidden = true; done.hidden = false; form.reset();
+    } catch (_) {
+      const body = `Email: ${email}\nIndustry: ${industry}\nAreas: ${areas.join(', ')}`;
+      location.href = `mailto:paul@centriai.com?subject=${encodeURIComponent('Free AI session sign-up')}&body=${encodeURIComponent(body)}`;
+    } finally {
+      submit.disabled = false; submit.textContent = 'Reserve my free seat';
+    }
+  });
+})();

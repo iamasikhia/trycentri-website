@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=202611281105">
+  <link rel="stylesheet" href="styles.css?v=202611281916">
 </head>
 <body>
 
@@ -25,7 +25,7 @@
         <a href="#approach">Approach</a>
         <a href="#stories">Stories</a>
         <a href="#faq">Questions</a>
-        <a href="mailto:paul@centriai.com?subject=Free%20AI%20session" class="nav-cta">Join a free AI session</a>
+        <a href="mailto:paul@centriai.com?subject=Free%20AI%20session" data-session class="nav-cta">Join a free AI session</a>
       </nav>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
         <span></span><span></span>
@@ -51,7 +51,7 @@
               putting AI agents to work inside the tools they already use.
             </p>
             <div class="hero-actions">
-              <a href="mailto:paul@centriai.com?subject=Free%20AI%20session" class="btn btn-solid">Join a free AI session</a>
+              <a href="mailto:paul@centriai.com?subject=Free%20AI%20session" data-session class="btn btn-solid">Join a free AI session</a>
               <a href="https://calendly.com/paul-centriai/ai-enablement-chat-with-centri-ai" target="_blank" rel="noopener" class="btn btn-line">Book a consultation</a>
             </div>
             <a class="hero-recognition" href="stories/hbs-fellowship.html">
@@ -695,7 +695,7 @@
       <div class="wrap">
         <div class="testimonial-cta closing-cta">
           <p>Let's find the hours <em>your business is losing.</em></p>
-          <div class="closing-actions"><a href="mailto:paul@centriai.com?subject=Free%20AI%20session" class="btn btn-light">Join a free AI session</a><a href="https://calendly.com/paul-centriai/ai-enablement-chat-with-centri-ai" target="_blank" rel="noopener" class="closing-link">or book a consultation</a></div>
+          <div class="closing-actions"><a href="mailto:paul@centriai.com?subject=Free%20AI%20session" data-session class="btn btn-light">Join a free AI session</a><a href="https://calendly.com/paul-centriai/ai-enablement-chat-with-centri-ai" target="_blank" rel="noopener" class="closing-link">or book a consultation</a></div>
         </div>
       </div>
     </section>
@@ -713,6 +713,54 @@
     </div>
   </footer>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="main.js?v=202611281105"></script>
+
+  <!-- FREE AI SESSION SIGN-UP -->
+  <dialog class="modal" id="session-modal" aria-labelledby="sm-title">
+    <button class="modal-close" type="button" aria-label="Close" data-close>&times;</button>
+    <form class="sm-form" novalidate>
+      <p class="sm-eyebrow">Free AI session</p>
+      <h2 id="sm-title">Reserve your seat</h2>
+      <p class="sm-intro">Tell us a little about your business and we&rsquo;ll send you the next session date.</p>
+
+      <label class="sm-field">
+        <span>Email</span>
+        <input type="email" name="email" autocomplete="email" placeholder="you@business.com" required>
+      </label>
+
+      <fieldset class="sm-field">
+        <legend>Your industry</legend>
+        <div class="sm-options">
+          <label><input type="radio" name="industry" value="Retail stores" required><span>Retail stores</span></label>
+          <label><input type="radio" name="industry" value="Marketing agencies"><span>Marketing agencies</span></label>
+          <label><input type="radio" name="industry" value="Property managers"><span>Property managers</span></label>
+          <label><input type="radio" name="industry" value="Creative agencies"><span>Creative agencies</span></label>
+          <label><input type="radio" name="industry" value="Other"><span>Other</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="sm-field">
+        <legend>Where would you like to use AI? <em>Pick any</em></legend>
+        <div class="sm-options">
+          <label><input type="checkbox" name="areas" value="Sales"><span>Sales</span></label>
+          <label><input type="checkbox" name="areas" value="Marketing"><span>Marketing</span></label>
+          <label><input type="checkbox" name="areas" value="Lead generation"><span>Lead generation</span></label>
+          <label><input type="checkbox" name="areas" value="Customer communication"><span>Customer communication</span></label>
+          <label><input type="checkbox" name="areas" value="Finance"><span>Finance</span></label>
+          <label><input type="checkbox" name="areas" value="Operations"><span>Operations</span></label>
+        </div>
+      </fieldset>
+
+      <p class="sm-error" role="alert" hidden></p>
+      <button class="btn btn-solid sm-submit" type="submit">Reserve my free seat</button>
+    </form>
+    <div class="sm-done" hidden>
+      <p class="sm-eyebrow">You&rsquo;re on the list</p>
+      <h2>Thank you</h2>
+      <p class="sm-intro">We&rsquo;ll email you the next session date and details shortly.</p>
+      <button class="btn btn-line" type="button" data-close>Close</button>
+    </div>
+  </dialog>
+
+  <script src="main.js?v=202611281916"></script>
 </body>
 </html>
