@@ -1832,3 +1832,4 @@ body.modal-open { overflow: hidden; }
 .modal, .modal * { box-sizing: border-box; }
 .modal { max-width: calc(100vw - 32px); margin: auto; }
 @media (max-width: 760px) { .sm-options span { padding: 7px 12px; font-size: 13.5px; } }
+.sm-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }

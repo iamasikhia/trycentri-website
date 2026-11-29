@@ -1,0 +1,15 @@
+-- Free AI session sign-ups from centriai.com. Run once in the Supabase SQL editor.
+create table if not exists public.session_signups (
+  id          uuid primary key default gen_random_uuid(),
+  created_at  timestamptz not null default now(),
+  email       text not null,
+  industry    text not null,
+  areas       text[] not null default '{}',
+  source      text,
+  user_agent  text
+);
+
+create index if not exists session_signups_created_at_idx on public.session_signups (created_at desc);
+
+-- Only the server (service role key) can read or write. No public access.
+alter table public.session_signups enable row level security;

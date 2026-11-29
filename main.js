@@ -370,14 +370,27 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
     if (!areas.length) return showError('Please pick at least one area.');
     err.hidden = true;
     submit.disabled = true; submit.textContent = 'Sending…';
-    const data = { email, industry, areas: areas.join(', '), _subject: 'Free AI session sign-up', _template: 'table', _captcha: 'false' };
+    const payload = { email, industry, areas, website: form.website ? form.website.value : '' };
+    const success = () => { form.hidden = true; done.hidden = false; form.reset(); };
     try {
-      const res = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
-      if (!res.ok) throw new Error(res.status);
-      form.hidden = true; done.hidden = false; form.reset();
+      // 1. Our backend: saves to Supabase and emails the team
+      const res = await fetch('/api/session-signup', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+      const out = await res.json().catch(() => ({}));
+      if (res.ok && out.ok) return success();
+      if (res.status === 400 && out.error) return showError(out.error);
+      throw new Error('api ' + res.status);
     } catch (_) {
-      const body = `Email: ${email}\nIndustry: ${industry}\nAreas: ${areas.join(', ')}`;
-      location.href = `mailto:paul@centriai.com?subject=${encodeURIComponent('Free AI session sign-up')}&body=${encodeURIComponent(body)}`;
+      try {
+        // 2. Backup: email-only form service
+        const res = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ email, industry, areas: areas.join(', '), _subject: 'Free AI session sign-up', _template: 'table', _captcha: 'false' }) });
+        if (!res.ok) throw new Error(res.status);
+        success();
+      } catch (_) {
+        // 3. Last resort: open the visitor's email app
+        const body = `Email: ${email}\nIndustry: ${industry}\nAreas: ${areas.join(', ')}`;
+        location.href = `mailto:paul@centriai.com?subject=${encodeURIComponent('Free AI session sign-up')}&body=${encodeURIComponent(body)}`;
+      }
     } finally {
       submit.disabled = false; submit.textContent = 'Reserve my free seat';
     }
