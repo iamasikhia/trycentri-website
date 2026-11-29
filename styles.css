@@ -1836,3 +1836,4 @@ body.modal-open { overflow: hidden; }
 .sm-field > span em { font-style: normal; font-weight: 400; color: var(--muted); }
 .sm-field textarea { width: 100%; padding: 12px 14px; font: inherit; font-size: 15px; line-height: 1.5; color: var(--ink); background: #fbf8f1; border: 1px solid var(--rule); border-radius: 0; outline: none; resize: vertical; }
 .sm-field textarea:focus { border-color: var(--ink); }
+.modal { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; touch-action: pan-y; }
