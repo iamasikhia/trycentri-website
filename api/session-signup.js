@@ -1,4 +1,4 @@
-// Free AI session sign-up: stores the sign-up in Supabase and emails it to the team.
+// AI session sign-up: stores the sign-up in Supabase and emails it to the team.
 // Env vars (set in Vercel): SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, RESEND_API_KEY,
 // optional SIGNUP_NOTIFY_TO (default paul@centriai.com), SIGNUP_FROM (default Resend's test sender).
 
@@ -35,7 +35,7 @@ async function notify(row) {
   if (!key) throw new Error('Resend not configured');
   const to = process.env.SIGNUP_NOTIFY_TO || 'paul@centriai.com';
   const from = process.env.SIGNUP_FROM || 'Centri AI <onboarding@resend.dev>';
-  const html = `<h2>New free AI session sign-up</h2>
+  const html = `<h2>New AI session sign-up</h2>
     <p><strong>Email:</strong> ${escapeHtml(row.email)}</p>
     <p><strong>Industry:</strong> ${escapeHtml(row.industry)}</p>
     <p><strong>Wants to use AI in:</strong> ${escapeHtml(row.areas.join(', '))}</p>
@@ -43,7 +43,7 @@ async function notify(row) {
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ from, to: [to], reply_to: row.email, subject: `Free AI session sign-up: ${row.industry}`, html }),
+    body: JSON.stringify({ from, to: [to], reply_to: row.email, subject: `AI session sign-up: ${row.industry}`, html }),
   });
   if (!res.ok) throw new Error(`Resend ${res.status}: ${await res.text()}`);
 }
