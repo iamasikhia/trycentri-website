@@ -1750,7 +1750,7 @@ em.upright { font-style: normal; }
 }
 
 /* Smaller hero lede */
-.hero-copy .lede { font-size: 16px; line-height: 1.6; }
+.hero-copy .lede { font-size: 15px; line-height: 1.6; }
 
 /* ---------- Free AI sessions (near the top) ---------- */
 .sessions-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: center; }
