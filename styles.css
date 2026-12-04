@@ -1843,3 +1843,5 @@ body.modal-open { overflow: hidden; }
 .stat-src { display: block; margin-top: 6px; font-size: 11px; line-height: 1.4; color: var(--muted); }
 .opp-note { margin: 24px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
 .opp-note strong { display: block; margin-bottom: 4px; font-weight: 500; color: var(--ink); }
+.hero-stats .stat-label { text-wrap: balance; }
+@media (min-width: 1200px) { .hero-stats .stat-label { white-space: nowrap; } }
