@@ -1837,3 +1837,9 @@ body.modal-open { overflow: hidden; }
 .sm-field textarea { width: 100%; padding: 12px 14px; font: inherit; font-size: 15px; line-height: 1.5; color: var(--ink); background: #fbf8f1; border: 1px solid var(--rule); border-radius: 0; outline: none; resize: vertical; }
 .sm-field textarea:focus { border-color: var(--ink); }
 .modal { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; touch-action: pan-y; }
+
+/* Hero: AI opportunity stats */
+.opp-title { margin: 0 0 14px; font-family: var(--serif); font-size: 22px; line-height: 1.25; color: var(--ink); }
+.stat-src { display: block; margin-top: 6px; font-size: 11px; line-height: 1.4; color: var(--muted); }
+.opp-note { margin: 24px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
+.opp-note strong { display: block; margin-bottom: 4px; font-weight: 500; color: var(--ink); }
