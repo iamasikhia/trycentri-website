@@ -2,7 +2,7 @@
 // Env vars (set in Vercel): SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, RESEND_API_KEY,
 // optional SIGNUP_NOTIFY_TO (default paul@centriai.com), SIGNUP_FROM (default Resend's test sender).
 
-const INDUSTRIES = ['Retail stores', 'Marketing agencies', 'Creative agencies', 'Service businesses', 'Other'];
+const INDUSTRIES = ['Retail stores', 'Marketing agencies', 'Service businesses', 'Other'];
 const AREAS = [
   'Sales', 'Marketing', 'Lead generation', 'Customer communication', 'Finance', 'Operations',
   'Content & social media', 'Customer support', 'Scheduling & bookings', 'Email & admin',
