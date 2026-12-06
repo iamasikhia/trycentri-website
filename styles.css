@@ -1845,3 +1845,5 @@ body.modal-open { overflow: hidden; }
 .opp-note strong { display: block; margin-bottom: 4px; font-weight: 500; color: var(--ink); }
 .hero-stats .stat-label { text-wrap: balance; }
 @media (min-width: 1200px) { .hero-stats .stat-label { white-space: nowrap; } }
+.steps .step-head { order: -1; display: flex; align-items: center; gap: 16px; margin: 0 0 18px; }
+.steps .step-head .step-num, .steps .step-head .icon { margin: 0; }
