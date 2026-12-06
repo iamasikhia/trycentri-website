@@ -1847,3 +1847,13 @@ body.modal-open { overflow: hidden; }
 @media (min-width: 1200px) { .hero-stats .stat-label { white-space: nowrap; } }
 .steps .step-head { order: -1; display: flex; align-items: center; gap: 16px; margin: 0 0 18px; }
 .steps .step-head .step-num, .steps .step-head .icon { margin: 0; }
+
+/* Gallery: curved bottom-left and top-right corners */
+.gallery .media { overflow: hidden; }
+.gallery .g-a { border-bottom-left-radius: 18px; }
+.gallery .g-b { border-top-right-radius: 18px; }
+@media (max-width: 960px) {
+  .gallery .g-a { border-bottom-left-radius: 0; border-top-right-radius: 18px; }
+  .gallery .g-b { border-top-right-radius: 0; }
+  .gallery .g-c { border-bottom-left-radius: 18px; }
+}
