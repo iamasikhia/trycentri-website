@@ -1863,3 +1863,7 @@ body.modal-open { overflow: hidden; }
 .hero-recognition .logo-nvidia { height: 22px; padding-left: 18px; border-left: 1px solid var(--rule); box-sizing: content-box; }
 @media (max-width: 760px) { .hero-recognition .logo-nvidia { height: 19px; padding-left: 14px; } }
 .hero-recognition .logo-nvidia { opacity: .78; }
+@media (max-width: 760px) {
+  .hero-recognition { flex-wrap: wrap; row-gap: 12px; }
+  .hero-recognition > span { flex-basis: 100%; }
+}
