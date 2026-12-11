@@ -363,15 +363,15 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
   form.addEventListener('submit', async e => {
     e.preventDefault();
     const email = form.email.value.trim();
-    const industry = (form.querySelector('input[name="industry"]:checked') || {}).value;
-    const problems = form.problems.value.trim();
+    const industry = form.industry.value;
+    const areas = [...form.querySelectorAll('input[name="areas"]:checked')].map(i => i.value);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showError('Please enter a valid email address.');
     if (!industry) return showError('Please choose your industry.');
-    if (problems.length < 5) return showError('Please tell us a little about the problems you are facing.');
+    if (!areas.length) return showError('Please pick at least one part of your business.');
     err.hidden = true;
     submit.disabled = true; submit.textContent = 'Sending…';
     const goals = form.goals.value.trim();
-    const payload = { email, industry, problems, goals, website: form.website ? form.website.value : '' };
+    const payload = { email, industry, areas, goals, website: form.website ? form.website.value : '' };
     const success = () => { form.hidden = true; done.hidden = false; form.reset(); };
     try {
       // 1. Our backend: saves to Supabase and emails the team
@@ -384,12 +384,12 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
       try {
         // 2. Backup: email-only form service
         const res = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ email, industry, problems, goals: goals || '-', _subject: 'AI session sign-up', _template: 'table', _captcha: 'false' }) });
+          body: JSON.stringify({ email, industry, pain_points: areas.join(', '), goals: goals || '-', _subject: 'AI session sign-up', _template: 'table', _captcha: 'false' }) });
         if (!res.ok) throw new Error(res.status);
         success();
       } catch (_) {
         // 3. Last resort: open the visitor's email app
-        const body = `Email: ${email}\nIndustry: ${industry}\nProblems: ${problems}\nWants from the session: ${goals || '-'}`;
+        const body = `Email: ${email}\nIndustry: ${industry}\nPain points: ${areas.join(', ')}\nWants from the session: ${goals || '-'}`;
         location.href = `mailto:paul@centriai.com?subject=${encodeURIComponent('AI session sign-up')}&body=${encodeURIComponent(body)}`;
       }
     } finally {

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=202612110924">
+  <link rel="stylesheet" href="styles.css?v=202612110945">
 </head>
 <body>
 
@@ -726,20 +726,51 @@
         <input type="email" name="email" autocomplete="email" placeholder="you@business.com" required>
       </label>
 
+      <label class="sm-field">
+        <span>Your industry</span>
+        <select name="industry" required>
+          <option value="" selected disabled>Choose your industry</option>
+          <option value="Retail &amp; e-commerce">Retail &amp; e-commerce</option>
+          <option value="Marketing &amp; creative agencies">Marketing &amp; creative agencies</option>
+          <option value="Professional services (legal, accounting, consulting)">Professional services (legal, accounting, consulting)</option>
+          <option value="Real estate &amp; property management">Real estate &amp; property management</option>
+          <option value="Construction &amp; trades">Construction &amp; trades</option>
+          <option value="Home services (cleaning, landscaping, repairs)">Home services (cleaning, landscaping, repairs)</option>
+          <option value="Healthcare &amp; medical practices">Healthcare &amp; medical practices</option>
+          <option value="Beauty, salons &amp; spas">Beauty, salons &amp; spas</option>
+          <option value="Fitness &amp; wellness">Fitness &amp; wellness</option>
+          <option value="Restaurants, cafes &amp; food">Restaurants, cafes &amp; food</option>
+          <option value="Hospitality &amp; travel">Hospitality &amp; travel</option>
+          <option value="Events &amp; entertainment">Events &amp; entertainment</option>
+          <option value="Education &amp; training">Education &amp; training</option>
+          <option value="Financial services &amp; insurance">Financial services &amp; insurance</option>
+          <option value="Logistics &amp; transportation">Logistics &amp; transportation</option>
+          <option value="Manufacturing">Manufacturing</option>
+          <option value="Automotive">Automotive</option>
+          <option value="Agriculture">Agriculture</option>
+          <option value="Technology &amp; software">Technology &amp; software</option>
+          <option value="Nonprofit">Nonprofit</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+
       <fieldset class="sm-field">
-        <legend>Your industry</legend>
+        <legend>What part of your business is your pain point currently related to? <em>Pick any</em></legend>
         <div class="sm-options">
-          <label><input type="radio" name="industry" value="Retail stores" required><span>Retail stores</span></label>
-          <label><input type="radio" name="industry" value="Marketing agencies"><span>Marketing agencies</span></label>
-          <label><input type="radio" name="industry" value="Service businesses"><span>Service businesses</span></label>
-          <label><input type="radio" name="industry" value="Other"><span>Other</span></label>
+          <label><input type="checkbox" name="areas" value="Sales"><span>Sales</span></label>
+          <label><input type="checkbox" name="areas" value="Marketing"><span>Marketing</span></label>
+          <label><input type="checkbox" name="areas" value="Lead generation"><span>Lead generation</span></label>
+          <label><input type="checkbox" name="areas" value="Customer communication"><span>Customer communication</span></label>
+          <label><input type="checkbox" name="areas" value="Customer support"><span>Customer support</span></label>
+          <label><input type="checkbox" name="areas" value="Finance &amp; bookkeeping"><span>Finance &amp; bookkeeping</span></label>
+          <label><input type="checkbox" name="areas" value="Operations"><span>Operations</span></label>
+          <label><input type="checkbox" name="areas" value="Content &amp; social media"><span>Content &amp; social media</span></label>
+          <label><input type="checkbox" name="areas" value="Scheduling &amp; bookings"><span>Scheduling &amp; bookings</span></label>
+          <label><input type="checkbox" name="areas" value="Email &amp; admin"><span>Email &amp; admin</span></label>
+          <label><input type="checkbox" name="areas" value="Hiring &amp; HR"><span>Hiring &amp; HR</span></label>
+          <label><input type="checkbox" name="areas" value="Inventory &amp; supply"><span>Inventory &amp; supply</span></label>
         </div>
       </fieldset>
-
-      <label class="sm-field">
-        <span>What problems are you facing in your business right now?</span>
-        <textarea name="problems" rows="4" maxlength="1500" required placeholder="A short note is fine, e.g. I spend hours every week chasing invoices and answering the same customer questions."></textarea>
-      </label>
 
       <label class="sm-field">
         <span>Anything you specifically want to get from the session? <em>Optional</em></span>
@@ -758,6 +789,6 @@
     </div>
   </dialog>
 
-  <script src="main.js?v=202612110924"></script>
+  <script src="main.js?v=202612110945"></script>
 </body>
 </html>
