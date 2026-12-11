@@ -3,10 +3,6 @@
 // optional SIGNUP_NOTIFY_TO (default paul@centriai.com), SIGNUP_FROM (default Resend's test sender).
 
 const INDUSTRIES = ['Retail stores', 'Marketing agencies', 'Service businesses', 'Other'];
-const AREAS = [
-  'Sales', 'Marketing', 'Lead generation', 'Customer communication', 'Finance', 'Operations',
-  'Content & social media', 'Customer support', 'Scheduling & bookings', 'Email & admin',
-];
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const escapeHtml = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -38,7 +34,7 @@ async function notify(row) {
   const html = `<h2>New AI session sign-up</h2>
     <p><strong>Email:</strong> ${escapeHtml(row.email)}</p>
     <p><strong>Industry:</strong> ${escapeHtml(row.industry)}</p>
-    <p><strong>Wants to use AI in:</strong> ${escapeHtml(row.areas.join(', '))}</p>
+    <p><strong>Problems they're facing:</strong> ${escapeHtml(row.problems).replace(/\n/g, '<br>')}</p>
     <p><strong>Wants from the session:</strong> ${row.goals ? escapeHtml(row.goals).replace(/\n/g, '<br>') : '-'}</p>`;
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
@@ -57,13 +53,13 @@ module.exports = async (req, res) => {
 
   const email = String(body.email || '').trim().toLowerCase().slice(0, 254);
   const industry = String(body.industry || '');
-  const areas = Array.isArray(body.areas) ? [...new Set(body.areas.map(String))].filter(a => AREAS.includes(a)) : [];
+  const problems = String(body.problems || '').trim().slice(0, 1500);
   if (!EMAIL_RE.test(email)) return res.status(400).json({ ok: false, error: 'Please enter a valid email address.' });
   if (!INDUSTRIES.includes(industry)) return res.status(400).json({ ok: false, error: 'Please choose your industry.' });
-  if (!areas.length) return res.status(400).json({ ok: false, error: 'Please pick at least one area.' });
+  if (problems.length < 5) return res.status(400).json({ ok: false, error: 'Please tell us a little about the problems you are facing.' });
 
   const goals = String(body.goals || '').trim().slice(0, 1000) || null;
-  const row = { email, industry, areas, goals, source: 'website', user_agent: String(req.headers['user-agent'] || '').slice(0, 300) };
+  const row = { email, industry, problems, goals, source: 'website', user_agent: String(req.headers['user-agent'] || '').slice(0, 300) };
   const [saved, mailed] = await Promise.allSettled([store(row), notify(row)]);
   if (saved.status === 'rejected') console.error('session-signup store failed:', saved.reason?.message);
   if (mailed.status === 'rejected') console.error('session-signup email failed:', mailed.reason?.message);

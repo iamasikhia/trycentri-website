@@ -6,6 +6,7 @@ create table if not exists public.session_signups (
   industry    text not null,
   areas       text[] not null default '{}',
   goals       text,
+  problems    text,
   source      text,
   user_agent  text
 );
@@ -17,3 +18,4 @@ alter table public.session_signups enable row level security;
 
 -- If the table already exists without it:
 alter table public.session_signups add column if not exists goals text;
+alter table public.session_signups add column if not exists problems text;
