@@ -1,0 +1,146 @@
+/* Centri AI, modern theme.
+   Loaded after styles.css. Remove this file's <link> to go back to the classic look. */
+
+:root {
+  --paper: #ffffff;
+  --paper-tint: #f5f5f3;
+  --ink: #0d0d0e;
+  --ink-soft: #3f4046;
+  --muted: #74757c;
+  --rule: #e7e7e4;
+  --accent: #d0532b;
+  --serif: "Geist", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --sans: "Geist", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --radius: 22px;
+  --radius-sm: 14px;
+}
+
+body { font-size: 16px; letter-spacing: -0.005em; }
+
+/* Headings: tight, confident sans */
+h1, h2, h3, .road-title, .sessions-title, .modal h2, .pc-name, .founder-name {
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+h2 { line-height: 1.05; }
+em, em.upright { font-style: normal; color: inherit; }
+h1 em, h2 em, .road-title em { color: var(--muted); }
+
+/* Small labels become mono, quiet */
+.eyebrow, .member-role, .gallery-caption, .story-meta, .stat-src, .road-stop em, .pc-eyebrow, .team-eyebrow {
+  font-family: var(--mono);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+.eyebrow { font-size: 12.5px; }
+
+/* Header */
+.site-header {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: saturate(180%) blur(16px);
+  -webkit-backdrop-filter: saturate(180%) blur(16px);
+  border-bottom-color: var(--rule);
+}
+.wordmark { font-weight: 600; font-size: 22px; letter-spacing: -0.03em; }
+.wordmark .logo { width: 21px; height: 24px; }
+.nav a { font-size: 14.5px; }
+.nav .nav-cta {
+  border: 0; padding: 9px 18px; border-radius: 999px;
+  background: var(--ink); color: #fff !important; font-weight: 500;
+}
+.nav .nav-cta:hover { background: #2a2a2e; }
+
+/* Buttons: pills */
+.btn { border-radius: 999px; padding: 14px 26px; font-weight: 500; letter-spacing: -0.01em; }
+.btn-solid:hover { background: #2a2a2e; border-color: #2a2a2e; }
+.btn-line { border-color: var(--rule); background: #fff; }
+.btn-line:hover { background: var(--paper-tint); color: var(--ink); border-color: #d6d6d2; }
+
+/* Roman numerals out */
+.section-num { display: none !important; }
+
+/* Every hard black rule softens */
+.hero-side .hero-stats, .hero-proof, .faq, .brain-steps, .trust-stack, .services, .stack-row,
+.founder, .story-card, .work-item, .steps, .tools, .models, .principles {
+  border-color: var(--rule) !important;
+}
+
+/* Decorative inner frames removed */
+.poster-card::before, .svc-visual::after, .road::before, .stories-track .story-card::before,
+.model-cards::before, .sessions-card::after { display: none !important; }
+
+/* Hero */
+.hero-h1 { font-weight: 500; letter-spacing: -0.045em; line-height: 1.02; }
+.hero-h1 em { color: var(--muted); }
+.opp-title { font-weight: 500; letter-spacing: -0.02em; }
+.stat-figure { font-weight: 500; letter-spacing: -0.04em; color: var(--ink); }
+.hero-proof .stat-figure { color: var(--accent); }
+.hero-side .hero-stats { border-top-color: var(--rule) !important; }
+
+/* Gallery: rounded, clean */
+.gallery .media, .gallery figure { border-radius: var(--radius) !important; overflow: hidden; }
+
+/* Cards and panels: soft, rounded */
+.svc-visual, .road, .sessions-card, .poster-card, .model-cards, .price-ladder li, .modal,
+.interview-video, .stories-track .story-card {
+  border: 1px solid var(--rule) !important;
+  border-radius: var(--radius) !important;
+  background: var(--paper-tint) !important;
+  box-shadow: none !important;
+}
+.stories-track .story-card { background: #fff !important; padding: 12px 12px 24px; }
+.story-img { border-radius: var(--radius-sm); }
+.svc-visual { background: var(--paper-tint) !important; }
+.chips li { border-radius: 999px; border-color: var(--rule); background: #fff; }
+.chips li:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+.svc-num, .brain-step-num { font-family: var(--mono); color: var(--muted); }
+.bub { border-radius: 16px; }
+
+/* Testimonials + closing: deep, not pure black */
+.testimonials, .closing { background: #0d0d0e; }
+.testimonial { border-radius: var(--radius); }
+.quote-mark { color: var(--accent); }
+
+/* Founder: straight, no pin */
+.pin { display: none !important; }
+.pinned-photo {
+  transform: none !important; padding: 0 !important; background: none !important; box-shadow: none !important;
+}
+.pinned-photo img { border-radius: var(--radius); }
+.pinned-photo figcaption { font-family: var(--sans); font-style: normal; font-size: 14px; color: var(--muted); padding: 14px 0 0; text-align: left; }
+.founder-name { letter-spacing: -0.045em; }
+.road-stop strong { font-weight: 500; letter-spacing: -0.04em; }
+.road-dot { background: #fff; }
+
+/* Tonia poster */
+.pc-photo { border-color: var(--rule); }
+
+/* FAQ, form fields */
+.sm-field input[type="email"], .sm-field textarea, .sm-field select { border-radius: 12px; background-color: #fff; }
+.sm-options span { background: #fff; }
+.modal { background: #fff !important; }
+
+/* Photos keep true colour */
+img { filter: none; }
+.hero-recognition img { mix-blend-mode: multiply; }
+
+/* Layout fixes for the sans type */
+.hero h1 { font-size: clamp(34px, 5.2vw, 76px); }
+.section-head { grid-template-columns: 1fr !important; gap: 12px; }
+.section-head h2 { max-width: 16ch; }
+.section-head h2.h2-oneline { max-width: none; }
+.hero-stats::before { background: var(--rule) !important; }
+.hero-stats { border-top-color: var(--rule) !important; }
+.gallery::before, .gallery::after { display: none !important; }
+.stat-src { font-size: 11px; }
+.hero h1 { font-size: clamp(34px, 4.4vw, 66px); }
+.testimonial { border-radius: 0; }
+.interview-quote p { font-size: clamp(26px, 2.3vw, 36px); letter-spacing: -0.03em; line-height: 1.2; }
+.section-head h2 { max-width: 24ch; }
+.steps::before { background: var(--rule) !important; }
+.step-time { font-family: var(--mono); font-weight: 400; letter-spacing: 0.04em; }
+.stories-track .story-img-poster, .story-img-poster { background: var(--paper-tint); }
+.stories-btn { border-color: var(--rule); }
+.gallery-caption, .gallery-caption *, .article-dek, .article figcaption, .article-source { font-style: normal !important; }
+.article img, .article figure img { border-radius: var(--radius-sm); }
