@@ -155,7 +155,7 @@ img { filter: none; }
 .meter-people span:nth-child(3) { background: #55565c; }
 
 /* Logo wordmark: mono, uppercase, spaced */
-.wordmark { font-family: "JetBrains Mono", var(--mono); font-weight: 500; font-size: 19px; letter-spacing: 0.12em; text-transform: uppercase; gap: 14px; }
+.wordmark { font-family: "JetBrains Mono", var(--mono); font-weight: 500; font-size: 19px; letter-spacing: 0; text-transform: uppercase; gap: 12px; }
 .wordmark .logo { width: 24px; height: 28px; }
 .wordmark-small { font-size: 16px; gap: 11px; }
 .wordmark-small .logo { width: 19px; height: 22px; }
