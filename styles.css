@@ -1585,7 +1585,7 @@ body::after {
 .road-track { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); position: relative; }
 .road-track::before { content: ""; position: absolute; left: 0; right: 0; top: 8px; height: 2px; background: repeating-linear-gradient(90deg, rgba(22,21,19,.35) 0 6px, transparent 6px 12px); }
 .road-track::after { content: ""; position: absolute; left: 0; top: 8px; height: 2px; width: 6%; background: var(--accent); }
-.road-stop { position: relative; padding: 34px 24px 0 0; display: grid; gap: 4px; }
+.road-stop { position: relative; padding: 34px 24px 0 0; display: grid; gap: 4px; align-content: start; }
 .road-dot { position: absolute; top: 0; left: 0; width: 18px; height: 18px; border-radius: 50%; background: var(--paper-tint); border: 2px solid rgba(22,21,19,.45); }
 .road-stop.is-now .road-dot { background: var(--accent); border-color: var(--accent); }
 .road-stop.is-now .road-dot::after { content: ""; position: absolute; inset: -8px; border-radius: 50%; border: 1px solid var(--accent); animation: road-pulse 2.2s ease-out infinite; }
