@@ -349,3 +349,8 @@ img { filter: none; }
 .hero-center .hero-h1 { margin-bottom: 40px; }
 @media (min-width: 901px) and (max-width: 1180px) { .hero-center { max-width: none !important; flex: 0 0 100% !important; } }
 @media (max-width: 900px) { .hero-center { max-width: none; } .hero-center .hero-h1 { font-size: 40px; } }
+
+/* Font trial: Figtree (closest free match to OpenAI Sans) */
+:root { --serif: "Figtree", "Geist", system-ui, sans-serif; --sans: "Figtree", "Geist", system-ui, sans-serif; }
+body { font-family: var(--sans); }
+h1, h2, h3, .hero-h1 { font-weight: 500; letter-spacing: -0.02em; }
