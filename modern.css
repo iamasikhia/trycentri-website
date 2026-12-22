@@ -153,3 +153,9 @@ img { filter: none; }
 .brain-core.is-hit .brain-icon { color: var(--accent-light); filter: drop-shadow(0 0 6px rgba(233,163,173,.6)); }
 .brain-line { stroke: #d6d6d2; }
 .meter-people span:nth-child(3) { background: #55565c; }
+
+/* Logo wordmark: mono, uppercase, spaced */
+.wordmark { font-family: "JetBrains Mono", var(--mono); font-weight: 500; font-size: 19px; letter-spacing: 0.12em; text-transform: uppercase; gap: 14px; }
+.wordmark .logo { width: 24px; height: 28px; }
+.wordmark-small { font-size: 16px; gap: 11px; }
+.wordmark-small .logo { width: 19px; height: 22px; }
