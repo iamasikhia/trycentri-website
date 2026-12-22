@@ -334,7 +334,7 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
   });
 }
 
-// AI session sign-up modal
+// AI workshop sign-up modal
 (() => {
   const modal = document.getElementById('session-modal');
   if (!modal || typeof modal.showModal !== 'function') return; // old browsers keep the mailto link
@@ -384,13 +384,13 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
       try {
         // 2. Backup: email-only form service
         const res = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ email, industry, pain_points: areas.join(', '), goals: goals || '-', _subject: 'AI session sign-up', _template: 'table', _captcha: 'false' }) });
+          body: JSON.stringify({ email, industry, pain_points: areas.join(', '), goals: goals || '-', _subject: 'AI workshop sign-up', _template: 'table', _captcha: 'false' }) });
         if (!res.ok) throw new Error(res.status);
         success();
       } catch (_) {
         // 3. Last resort: open the visitor's email app
-        const body = `Email: ${email}\nIndustry: ${industry}\nPain points: ${areas.join(', ')}\nWants from the session: ${goals || '-'}`;
-        location.href = `mailto:paul@centriai.com?subject=${encodeURIComponent('AI session sign-up')}&body=${encodeURIComponent(body)}`;
+        const body = `Email: ${email}\nIndustry: ${industry}\nPain points: ${areas.join(', ')}\nWants from the workshop: ${goals || '-'}`;
+        location.href = `mailto:paul@centriai.com?subject=${encodeURIComponent('AI workshop sign-up')}&body=${encodeURIComponent(body)}`;
       }
     } finally {
       submit.disabled = false; submit.textContent = 'Reserve my seat';
