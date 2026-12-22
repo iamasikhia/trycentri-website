@@ -212,3 +212,33 @@ img { filter: none; }
   .gallery .g-c { --r: 3deg; --y: -4px; } .gallery .g-d { --r: -3deg; --y: 4px; }
 }
 @media (min-width: 761px) { .gallery .media { width: clamp(190px, 21.5vw, 300px); margin: 0 -6px; } }
+
+/* Hero v3: polaroids framing centered hero text */
+.hero-stage.gallery { position: relative; display: flex !important; justify-content: center; align-items: center; min-height: 640px; padding: 40px 0 64px; margin: 0; }
+.hero-center { position: relative; z-index: 5; max-width: 640px; text-align: center; }
+.hero-center .eyebrow { margin-bottom: 22px; }
+.hero-center .hero-h1 { font-size: clamp(38px, 4.4vw, 62px); line-height: 1.04; }
+.hero-center .hero-h1 .line { display: inline; white-space: normal; }
+.hero-center .lede { max-width: 540px; margin: 26px auto 32px; font-size: 17px; line-height: 1.55; color: var(--ink-soft); }
+.hero-center .hero-actions { justify-content: center; }
+.hero-center .hero-recognition { display: flex; justify-content: center; margin: 36px 0 0; padding: 0; border: 0; }
+.hero-stage.gallery .media { position: absolute; margin: 0; width: clamp(150px, 15.5vw, 228px); padding: 10px 10px 40px; }
+.hero-stage .g-a { left: 0; top: 30px; --r: -7deg; --y: 0px; }
+.hero-stage .g-c { left: 3%; top: 330px; --r: 5deg; --y: 0px; }
+.hero-stage .g-b { right: 0; top: 10px; --r: 6deg; --y: 0px; }
+.hero-stage .g-d { right: 4%; top: 320px; --r: -4deg; --y: 0px; }
+.hero-band { margin-top: 8px; }
+@media (max-width: 1100px) {
+  .hero-center { max-width: 520px; }
+  .hero-stage.gallery .media { width: 150px; }
+}
+@media (max-width: 900px) {
+  .hero-stage.gallery { flex-wrap: wrap; min-height: 0; padding: 8px 0 40px; row-gap: 6px; }
+  .hero-center { order: -1; flex: 0 0 100%; max-width: none; text-align: left; margin-bottom: 36px; }
+  .hero-center .lede { margin-left: 0; }
+  .hero-center .hero-actions { justify-content: flex-start; }
+  .hero-center .hero-recognition { justify-content: flex-start; }
+  .hero-stage.gallery .media { position: relative; left: auto; right: auto; top: auto; width: 47%; margin: 0 -4px; padding: 7px 7px 28px; }
+}
+.hero-center .hero-h1 .line { display: block; text-wrap: balance; }
+@media (max-width: 900px) { .hero-center .hero-recognition > span { text-align: left !important; } }
