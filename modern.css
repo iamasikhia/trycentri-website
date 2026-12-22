@@ -159,3 +159,31 @@ img { filter: none; }
 .wordmark .logo { width: 24px; height: 28px; }
 .wordmark-small { font-size: 16px; gap: 11px; }
 .wordmark-small .logo { width: 19px; height: 22px; }
+
+/* Hero v2: short hook, logos beside it, numbers in one wine row */
+.hero-grid-v2 { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 48px; margin-bottom: 72px; }
+.hero-grid-v2 .lede { max-width: 620px; font-size: 18px; line-height: 1.55; margin: 0 0 32px; color: var(--ink-soft); }
+.hero-grid-v2 .hero-recognition { margin: 0; padding: 0; border: 0; }
+.hero-band { margin-bottom: 72px; }
+.hero-band .opp-title { margin: 0 0 18px; font-size: 15px; font-family: var(--mono); font-weight: 400; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.band-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--rule); }
+.band-stat { display: flex; flex-direction: column; gap: 8px; padding: 28px 28px 0 0; }
+.band-stat + .band-stat { padding-left: 28px; border-left: 1px solid var(--rule); }
+.band-figure { font-size: clamp(44px, 5vw, 72px); font-weight: 500; letter-spacing: -0.045em; line-height: 1; color: var(--accent); white-space: nowrap; }
+.band-label { font-size: 15.5px; color: var(--ink); max-width: 26ch; }
+.hero-h1 .line { text-wrap: balance; }
+@media (max-width: 960px) {
+  .hero-grid-v2 { grid-template-columns: 1fr; gap: 32px; align-items: start; margin-bottom: 56px; }
+}
+@media (max-width: 760px) {
+  .band-row { grid-template-columns: 1fr; }
+  .band-stat { padding: 22px 0; }
+  .band-stat + .band-stat { padding-left: 0; border-left: 0; border-top: 1px solid var(--rule); }
+  .hero-grid-v2 .lede { font-size: 16.5px; }
+  .hero-grid-v2 .hero-recognition { justify-content: flex-start; }
+  .hero-grid-v2 .hero-recognition:has(> :nth-child(3)) > span { text-align: left; }
+}
+.band-stat > * { font-style: normal !important; margin: 0 !important; }
+.band-label { line-height: 1.45; max-width: 30ch; text-wrap: balance; }
+.band-stat .stat-src { margin-top: 2px !important; }
+.band-stat { gap: 10px; }
