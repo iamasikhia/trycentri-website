@@ -242,3 +242,36 @@ img { filter: none; }
 }
 .hero-center .hero-h1 .line { display: block; text-wrap: balance; }
 @media (max-width: 900px) { .hero-center .hero-recognition > span { text-align: left !important; } }
+
+/* Hero photos: clean rounded tiles (no frame, no tilt) */
+.hero-stage.gallery .media { padding: 0 !important; background: none; border-radius: 16px !important; overflow: hidden !important; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 18px 40px -22px rgba(0,0,0,.35); --r: 0deg !important; }
+.hero-stage.gallery .media img { border-radius: 0; aspect-ratio: 4 / 3; }
+.hero-stage .g-a { width: clamp(170px, 19vw, 270px) !important; left: 1%; top: 10px; }
+.hero-stage .g-c { width: clamp(150px, 15vw, 220px) !important; left: 0; top: 330px; }
+.hero-stage .g-b { width: clamp(160px, 17vw, 250px) !important; right: 0; top: 40px; }
+.hero-stage .g-b img { aspect-ratio: 4 / 5; }
+.hero-stage .g-d { width: clamp(150px, 16vw, 230px) !important; right: 3%; top: 420px; }
+.hero-stage.gallery .media:hover { --r: 0deg; transform: translateY(var(--y, 0)) scale(1.02); }
+@media (max-width: 900px) {
+  .hero-stage.gallery { gap: 10px; row-gap: 10px; }
+  .hero-stage.gallery .media { width: calc(50% - 5px) !important; margin: 0 !important; }
+  .hero-stage.gallery .media img, .hero-stage .g-b img { aspect-ratio: 4 / 3; }
+}
+/* Show each photo whole, at its natural shape */
+.hero-stage.gallery .media img, .hero-stage .g-b img { aspect-ratio: auto !important; height: auto !important; object-fit: contain; }
+.hero-stage .g-a { top: 0; }
+.hero-stage .g-c { top: 360px; }
+.hero-stage .g-d { top: 400px; }
+@media (max-width: 900px) {
+  .hero-stage.gallery { align-items: flex-start; }
+  .hero-stage.gallery .media img, .hero-stage .g-b img { aspect-ratio: auto !important; }
+}
+@media (max-width: 900px) {
+  .hero-stage .g-a { order: 1; width: 100% !important; }
+  .hero-stage .g-c { order: 2; }
+  .hero-stage .g-b { order: 3; }
+  .hero-stage .g-d { order: 4; width: 100% !important; }
+}
+@media (max-width: 900px) {
+  .hero-stage.gallery .media.g-a, .hero-stage.gallery .media.g-d { width: 100% !important; }
+}
