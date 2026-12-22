@@ -371,3 +371,10 @@ h1, h2, h3, .hero-h1 { font-weight: 500; letter-spacing: -0.02em; }
   .hero-stage .g-a, .hero-stage .g-c { left: -24px !important; }
   .hero-stage .g-b, .hero-stage .g-d { right: -24px !important; }
 }
+
+/* Mobile polish */
+.pr .pr-vis + h3 { margin-top: 22px; }
+@media (max-width: 600px) {
+  .hero-center .eyebrow { font-size: 11px; letter-spacing: .04em; }
+  .pr .pr-vis + h3 { margin-top: 18px; }
+}
