@@ -187,3 +187,28 @@ img { filter: none; }
 .band-label { line-height: 1.45; max-width: 30ch; text-wrap: balance; }
 .band-stat .stat-src { margin-top: 2px !important; }
 .band-stat { gap: 10px; }
+
+/* Hero gallery as scattered polaroids */
+.gallery { display: flex !important; justify-content: center; align-items: center; gap: 0; padding: 36px 0 56px; grid-template-columns: none !important; grid-template-rows: none !important; }
+.gallery .media {
+  position: relative; flex: 0 0 auto; width: clamp(200px, 23vw, 320px); height: auto !important; aspect-ratio: auto !important;
+  margin: 0 -18px; padding: 12px 12px 52px; background: #fff; overflow: visible !important;
+  border-radius: 3px !important; box-shadow: 0 1px 3px rgba(0,0,0,.08), 0 28px 50px -22px rgba(0,0,0,.38);
+  transform: translateY(var(--y, 0)) rotate(var(--r, 0deg)); transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s;
+}
+.gallery .media img { width: 100%; height: auto !important; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 1px; transform: none !important; }
+.gallery .g-a { --r: -6deg; --y: 14px; z-index: 2; }
+.gallery .g-b { --r: 4deg; --y: -20px; z-index: 3; }
+.gallery .g-c { --r: -3deg; --y: 26px; z-index: 1; }
+.gallery .g-d { --r: 7deg; --y: -4px; z-index: 4; }
+.gallery .media:hover { --r: 0deg; z-index: 6; box-shadow: 0 1px 3px rgba(0,0,0,.08), 0 36px 60px -24px rgba(0,0,0,.45); }
+.motion .gallery .media.unveil { clip-path: none !important; opacity: 0; transform: translateY(calc(var(--y, 0px) + 48px)) rotate(var(--r, 0deg)); transition: opacity .8s ease var(--d, 0ms), transform 1.1s cubic-bezier(.2,.7,.2,1) var(--d, 0ms); }
+.motion .gallery .media.unveil.is-in { opacity: 1; transform: translateY(var(--y, 0)) rotate(var(--r, 0deg)); }
+.gallery-caption { border-top: 0 !important; text-align: center; }
+@media (max-width: 760px) {
+  .gallery { flex-wrap: wrap; padding: 20px 0 32px; row-gap: 4px; }
+  .gallery .media { width: 47%; margin: 0 -4px; padding: 7px 7px 28px; }
+  .gallery .g-a { --r: -4deg; --y: 0px; } .gallery .g-b { --r: 3deg; --y: 8px; }
+  .gallery .g-c { --r: 3deg; --y: -4px; } .gallery .g-d { --r: -3deg; --y: 4px; }
+}
+@media (min-width: 761px) { .gallery .media { width: clamp(190px, 21.5vw, 300px); margin: 0 -6px; } }
