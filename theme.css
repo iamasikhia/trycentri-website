@@ -92,3 +92,15 @@ h1 em, h2 em, .hero-h1 em, .road-title em, .closing-cta em { font-style: normal 
 .photo-band blockquote p { font-weight: 600 !important; }
 /* Wordmark in Figtree */
 .wordmark { font-family: "Figtree", var(--sans) !important; font-weight: 700 !important; letter-spacing: 0.02em !important; }
+
+/* Site-wide: less red. Wine stays on buttons and small accents. */
+h1 em, h2 em, h1 em.upright, h2 em.upright, .hero-h1 em, .road-title em, .closing-cta em, .closing-cta p em { color: var(--muted) !important; }
+.intro-lead { color: var(--ink) !important; }
+.eyebrow, .team-eyebrow { color: var(--ink-soft) !important; }
+
+/* Mobile polish */
+@media (max-width: 760px) {
+  .closing-cta p { line-height: 1.15 !important; font-size: clamp(28px, 8vw, 34px) !important; }
+  .t-links a, .closing-link, .member-link, .footer-li, .back-link, .site-footer a { display: inline-flex; align-items: center; min-height: 40px; }
+  .t-links { gap: 16px !important; }
+}
