@@ -10,10 +10,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600;700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261223111716">
-  <link rel="stylesheet" href="modern.css?v=20261223111716">
-  <link rel="stylesheet" href="theme.css?v=20261223111716">
-  <link rel="stylesheet" href="home.css?v=20261223111716">
+  <link rel="stylesheet" href="styles.css?v=20261223112017">
+  <link rel="stylesheet" href="modern.css?v=20261223112017">
+  <link rel="stylesheet" href="theme.css?v=20261223112017">
+  <link rel="stylesheet" href="home.css?v=20261223112017">
 </head>
 <body class="home-v2">
 
@@ -122,14 +122,27 @@
           </article>
           <a class="vb vb-steps" href="approach.html">
             <span class="vb-num">How an engagement runs</span>
-            <ol><li><b>Listen</b><span>Week 1</span></li><li><b>Build</b><span>Weeks 2&ndash;4</span></li><li><b>Teach</b><span>Weeks 4&ndash;5</span></li><li><b>Enable</b><span>Handover</span></li></ol>
+            <ol class="vt">
+              <li><i>1</i><div><b>Listen</b><span>Week 1</span></div></li>
+              <li><i>2</i><div><b>Build</b><span>Weeks 2&ndash;4</span></div></li>
+              <li><i>3</i><div><b>Teach</b><span>Weeks 4&ndash;5</span></div></li>
+              <li><i>4</i><div><b>Enable</b><span>Handover</span></div></li>
+            </ol>
             <span class="vb-link">See our approach <span aria-hidden="true">&rarr;</span></span>
           </a>
           <a class="vb vb-platform" href="platform.html">
-            <span class="vb-badge">Coming soon</span>
-            <h3>The Centri platform</h3>
-            <p>Assess, implement and safely operate AI agents, with human approval, data controls and measured results built in.</p>
-            <span class="vb-link">Learn more <span aria-hidden="true">&rarr;</span></span>
+            <div class="vp-copy">
+              <span class="vb-badge">Coming soon</span>
+              <h3>The Centri platform</h3>
+              <p>Assess, implement and safely operate AI agents, with human approval, data controls and measured results built in.</p>
+              <span class="vb-link">Learn more <span aria-hidden="true">&rarr;</span></span>
+            </div>
+            <div class="vp-panel" aria-hidden="true">
+              <p class="vp-title">Agent settings</p>
+              <div class="vp-row"><span>Human approval</span><em class="vp-tog on"></em></div>
+              <div class="vp-row"><span>Data controls</span><em class="vp-tog on"></em></div>
+              <div class="vp-row"><span>Measured results</span><em class="vp-tog on"></em></div>
+            </div>
           </a>
         </div>
       </div>
@@ -410,6 +423,6 @@
     </div>
   </dialog>
 
-  <script src="main.js?v=20261223111716"></script>
+  <script src="main.js?v=20261223112017"></script>
 </body>
 </html>
