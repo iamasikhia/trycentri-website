@@ -209,3 +209,5 @@ h1 em, h2 em, .hero-h1 em, .v-h1 em, .road-title em, .closing-cta em, .v-model-t
   letter-spacing: -0.01em !important; color: var(--ink) !important;
 }
 @media (max-width: 1000px) { .v-quote-grid { grid-template-columns: 1fr !important; } }
+.v-stats { padding: 96px 0 40px; }
+.v-hero { padding-bottom: 104px; }
