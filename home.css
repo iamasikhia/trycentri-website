@@ -243,3 +243,19 @@ h1 em, h2 em, .hero-h1 em, .v-h1 em, .road-title em, .closing-cta em, .v-model-t
 .vb-steps .vt li { border-bottom: 0; }
 .vb-steps .vt li b::before { content: none; }
 .vb-platform .vp-title { font-size: 11.5px !important; color: var(--muted) !important; margin: 0 0 6px !important; }
+
+/* ---------- Photo mosaic (replaces scrolling strip) ---------- */
+.v-mosaic { display: grid; grid-template-columns: 1.4fr 1fr 1fr; grid-template-rows: 250px 250px; gap: 16px; }
+.vm { position: relative; margin: 0; border-radius: 22px; overflow: hidden; background: var(--rule); }
+.vm img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+.vm:hover img { transform: scale(1.04); }
+.vm-a { grid-row: span 2; }
+.vm-w { grid-column: span 2; }
+.vm figcaption { position: absolute; left: 14px; bottom: 14px; background: rgba(255,255,255,.92); backdrop-filter: blur(6px);
+  padding: 6px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 500; color: var(--ink); }
+@media (max-width: 760px) {
+  .v-mosaic { grid-template-columns: 1fr 1fr; grid-template-rows: 260px 170px 200px; gap: 12px; }
+  .vm-a { grid-row: auto; grid-column: span 2; }
+  .vm-w { grid-column: span 2; }
+}
+@media (max-width: 760px) { .vm figcaption { font-size: 11.5px; left: 10px; bottom: 10px; white-space: nowrap; } }
