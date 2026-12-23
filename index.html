@@ -10,10 +10,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600;700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261223112333">
-  <link rel="stylesheet" href="modern.css?v=20261223112333">
-  <link rel="stylesheet" href="theme.css?v=20261223112333">
-  <link rel="stylesheet" href="home.css?v=20261223112333">
+  <link rel="stylesheet" href="styles.css?v=20261223112709">
+  <link rel="stylesheet" href="modern.css?v=20261223112709">
+  <link rel="stylesheet" href="theme.css?v=20261223112709">
+  <link rel="stylesheet" href="home.css?v=20261223112709">
 </head>
 <body class="home-v2">
 
@@ -63,26 +63,16 @@
             <img src="assets/images/gallery-1.jpg" alt="Paul Asikhia presenting how one AI agent connects email, CRM, Zoom, docs, calendar and Slack">
             <figcaption>Paul Asikhia, Founder</figcaption>
           </figure>
-          <div class="v-console" aria-label="Illustrative example of a Centri AI agent at work">
-            <div class="vc-top"><span class="vc-dot"></span><strong>Your AI agent</strong><span class="vc-live">Working</span></div>
-            <ul class="vc-feed">
-              <li class="vc-item vc-1">
-                <span class="vc-ico">&#9993;</span>
-                <div><p class="vc-t">New enquiry from Maria L.</p><p class="vc-s">Reply drafted, call slot held for Thursday</p></div>
-                <span class="vc-btn">Approve</span>
-              </li>
-              <li class="vc-item vc-2">
-                <span class="vc-ico">$</span>
-                <div><p class="vc-t">Invoice 1042 is overdue</p><p class="vc-s">Friendly reminder drafted</p></div>
-                <span class="vc-btn">Approve</span>
-              </li>
-              <li class="vc-item vc-3">
-                <span class="vc-ico">&#9742;</span>
-                <div><p class="vc-t">Call with the Lees</p><p class="vc-s">Summary saved to your CRM</p></div>
-                <span class="vc-ok">Done</span>
-              </li>
-            </ul>
-            <p class="vc-foot"><span>You approve what goes out</span><span>Illustrative example</span></p>
+          <div class="v-console v-path" aria-label="Illustrative example of a business owner's path from AI novice to expert">
+            <div class="vc-top"><span class="vc-dot"></span><strong>Your path with Centri</strong><span class="vp-pill">Novice &rarr; Expert</span></div>
+            <ol class="vpath">
+              <li class="vs done vc-1"><span class="vs-ic">&#10003;</span><div><p class="vc-t">Learn AI the safe way</p><p class="vc-s">Hands-on workshop for you and your team</p></div><span class="vs-lv">Novice</span></li>
+              <li class="vs done vc-2"><span class="vs-ic">&#10003;</span><div><p class="vc-t">Build your first agent, together</p><p class="vc-s">On the task that costs you the most hours</p></div><span class="vs-lv">Builder</span></li>
+              <li class="vs now vc-3"><span class="vs-ic"></span><div><p class="vc-t">Run it with confidence</p><p class="vc-s">You approve what matters</p></div><span class="vs-lv">Operator</span></li>
+              <li class="vs next vc-4"><span class="vs-ic"></span><div><p class="vc-t">Build new agents on your own</p><p class="vc-s">No developer needed</p></div><span class="vs-lv">Expert</span></li>
+            </ol>
+            <div class="vbar"><span class="vbar-fill"></span></div>
+            <p class="vc-foot"><span>From novice to expert</span><span>Illustrative example</span></p>
           </div>
         </div>
       </div>
@@ -120,30 +110,6 @@
             <h3>Integration</h3>
             <p>We connect AI to the systems you rely on every day, so the work happens where your team already is.</p>
           </article>
-          <a class="vb vb-steps" href="approach.html">
-            <span class="vb-num">How an engagement runs</span>
-            <ol class="vt">
-              <li><i>1</i><div><b>Listen</b><span>Week 1</span></div></li>
-              <li><i>2</i><div><b>Build</b><span>Weeks 2&ndash;4</span></div></li>
-              <li><i>3</i><div><b>Teach</b><span>Weeks 4&ndash;5</span></div></li>
-              <li><i>4</i><div><b>Enable</b><span>Handover</span></div></li>
-            </ol>
-            <span class="vb-link">See our approach <span aria-hidden="true">&rarr;</span></span>
-          </a>
-          <a class="vb vb-platform" href="platform.html">
-            <div class="vp-copy">
-              <span class="vb-badge">Coming soon</span>
-              <h3>The Centri platform</h3>
-              <p>Assess, implement and safely operate AI agents, with human approval, data controls and measured results built in.</p>
-              <span class="vb-link">Learn more <span aria-hidden="true">&rarr;</span></span>
-            </div>
-            <div class="vp-panel" aria-hidden="true">
-              <p class="vp-title">Agent settings</p>
-              <div class="vp-row"><span>Human approval</span><em class="vp-tog on"></em></div>
-              <div class="vp-row"><span>Data controls</span><em class="vp-tog on"></em></div>
-              <div class="vp-row"><span>Measured results</span><em class="vp-tog on"></em></div>
-            </div>
-          </a>
         </div>
       </div>
     </section>
@@ -427,6 +393,6 @@
     </div>
   </dialog>
 
-  <script src="main.js?v=20261223112333"></script>
+  <script src="main.js?v=20261223112709"></script>
 </body>
 </html>
