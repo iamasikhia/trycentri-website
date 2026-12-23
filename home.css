@@ -8,8 +8,8 @@
   content: ""; position: absolute; width: 900px; height: 900px; right: -260px; top: -320px; border-radius: 50%;
   background: radial-gradient(circle, rgba(140,29,47,.10) 0%, rgba(140,29,47,0) 62%); pointer-events: none;
 }
-.v-hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 64px; align-items: center; position: relative; }
-.v-h1 { font-size: clamp(48px, 4.9vw, 74px) !important; line-height: 1 !important; margin: 22px 0 24px; }
+.v-hero-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 64px; align-items: center; position: relative; }
+.v-h1 { font-size: clamp(38px, 3.7vw, 56px) !important; line-height: 1.04 !important; margin: 22px 0 24px; }
 .v-h1 > span { display: block; white-space: nowrap; }
 .v-lede { font-size: 19px; line-height: 1.55; color: var(--ink-soft); max-width: 520px; margin: 0 0 32px; }
 .v-hero .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: flex-start; margin: 0 0 40px; }
@@ -162,3 +162,15 @@
 .vb .bq-out { color: #fff !important; }
 .vb .bq-in { color: var(--ink) !important; }
 @media (max-width: 760px) { .v-h1 > span { white-space: normal; display: inline; } .v-console { left: 0; } }
+
+/* Figtree pass */
+.v-stats-title { font-weight: 600; letter-spacing: -0.03em; font-size: 24px; }
+.v-num { font-weight: 600; letter-spacing: -0.05em; font-size: clamp(56px, 6vw, 88px); }
+.vb h3 { font-weight: 600; letter-spacing: -0.03em; font-size: 26px; }
+.vb-platform h3 { font-size: 34px; }
+.vb-steps li b { font-weight: 600; font-size: 19px; letter-spacing: -0.02em; }
+.v-model-text { font-weight: 600; letter-spacing: -0.035em; font-size: clamp(30px, 3.4vw, 48px); line-height: 1.12; }
+.v-model-text em { font-style: normal; }
+.v-q-1 blockquote { font-size: clamp(26px, 2.3vw, 34px) !important; letter-spacing: -0.03em; font-weight: 600 !important; line-height: 1.2 !important; }
+@media (max-width: 760px) { .v-h1 { font-size: min(40px, 9.6vw) !important; } }
+.v-q-1 blockquote { font-size: clamp(28px, 2.7vw, 40px) !important; }

@@ -10,18 +10,18 @@
   --accent-light: #8c1d2f;
   --blush: #f5e3de;
   --card: #ffffff;
-  --display: "Instrument Serif", "EB Garamond", Georgia, serif;
+  --display: "Figtree", "Helvetica Neue", Arial, sans-serif;
 }
 body { background: var(--paper); color: var(--ink); }
 
 /* Headlines: serif, with italic wine accents */
 h1, h2, .hero-h1, .road-title, .founder-name, .closing-cta p, .photo-band blockquote p, .opp-title, .page-intro h1 {
-  font-family: var(--display) !important; font-weight: 400 !important; letter-spacing: -0.01em !important;
+  font-family: var(--display) !important; font-weight: 600 !important; letter-spacing: -0.035em !important;
 }
 h1, .hero-h1 { line-height: 1.02 !important; }
 h2 { line-height: 1.04; font-size: clamp(40px, 4.6vw, 64px); }
 h3 { font-weight: 500; letter-spacing: -0.02em; }
-h1 em, h2 em, .hero-h1 em, .road-title em, .closing-cta em { font-style: italic !important; color: var(--accent) !important; }
+h1 em, h2 em, .hero-h1 em, .road-title em, .closing-cta em { font-style: normal !important; color: var(--accent) !important; }
 .hero-center .hero-h1 { font-size: clamp(46px, 4.5vw, 66px) !important; }
 @media (max-width: 900px) { .hero-center .hero-h1 { font-size: min(50px, 9vw) !important; } }
 
@@ -84,3 +84,9 @@ h1 em, h2 em, .hero-h1 em, .road-title em, .closing-cta em { font-style: italic 
 .testimonial { padding: 36px 34px 40px !important; }
 .photo-band blockquote p.pb-label, .photo-band .pb-label { font-family: var(--sans) !important; font-size: 12px !important; line-height: 1 !important; }
 @media (max-width: 600px) { .eyebrow, .team-eyebrow { font-size: 10px !important; letter-spacing: .05em !important; padding: 6px 11px; white-space: nowrap; } }
+
+/* Figtree headlines */
+.band-figure { font-weight: 600 !important; letter-spacing: -0.04em !important; }
+.hero-band .opp-title { font-size: 22px !important; }
+.testimonial blockquote, .testimonial p { font-weight: 500; letter-spacing: -0.02em; font-size: clamp(19px, 1.6vw, 23px); }
+.photo-band blockquote p { font-weight: 600 !important; }
