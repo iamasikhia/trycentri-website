@@ -259,3 +259,13 @@ h1 em, h2 em, .hero-h1 em, .v-h1 em, .road-title em, .closing-cta em, .v-model-t
   .vm-w { grid-column: span 2; }
 }
 @media (max-width: 760px) { .vm figcaption { font-size: 11.5px; left: 10px; bottom: 10px; white-space: nowrap; } }
+
+/* Hero photo: gallery-1, Paul on the left, agent card on the right */
+.v-photo { left: 0; right: auto; width: 76%; transform: rotate(-1.5deg); }
+.v-photo img { aspect-ratio: 1656 / 1800; object-position: 50% 50%; }
+.v-photo figcaption { top: 16px; bottom: auto; }
+.v-console { left: auto; right: -20px; bottom: -24px; width: 62%; }
+@media (max-width: 760px) {
+  .v-photo { width: 92%; align-self: flex-start; transform: rotate(-1deg); }
+  .v-console { right: 0; width: 100%; margin-top: -70px; }
+}
