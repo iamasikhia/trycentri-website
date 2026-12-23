@@ -1,0 +1,53 @@
+/* Dark mode trial */
+:root {
+  --paper: #121110; --paper-tint: #1a1917; --ink: #f2eee8; --ink-soft: #c8c1b7; --muted: #918a80; --rule: #2d2b28;
+  --card: #1d1c1a; --blush: #221a1b; --accent: #b3263d; --accent-light: #e9a3ad;
+}
+html, body { background: var(--paper) !important; color: var(--ink) !important; }
+.site-header { background: rgba(18,17,16,.88) !important; border-bottom-color: var(--rule) !important; }
+.wordmark, .nav a, h1, h2, h3, p, li, summary, figcaption, strong, b, dt, dd, blockquote { color: inherit; }
+h1, h2, h3, .v-num, .band-figure, .founder-name, .road-title, .v-model-text, .closing-cta p, .vb h3 { color: var(--ink) !important; }
+.nav a { color: var(--ink-soft) !important; } .nav a:hover { color: var(--ink) !important; }
+.nav-cta, .btn-solid, .closing .btn-light, .sm-submit { background: var(--accent) !important; border-color: var(--accent) !important; color: #fff !important; }
+.btn-line, .btn-mini { background: transparent !important; color: var(--ink) !important; border-color: #3a3734 !important; }
+.eyebrow, .team-eyebrow { background: var(--card) !important; border-color: var(--rule) !important; color: var(--ink-soft) !important; }
+
+/* Cards and surfaces */
+.v-console, .vb, .v-quotes .v-q, .v-quotes .v-q-1, .vp-row, .road, .svc-visual, .pr-vis, .model-card, .faq-item, .story-card, .vm figcaption,
+.v-photo figcaption, .vb-panel, .testimonial, .poster-card, .sessions-card, .chips li, .vb-tools li, .modal, .page-intro { background: var(--card) !important; border-color: var(--rule) !important; color: var(--ink) !important; }
+.vb-panel { background: rgba(29,28,26,.94) !important; }
+.v-services, .v-model, .v-quotes, .section-tint, #faq { background: var(--paper-tint) !important; }
+.v-stats, .v-hero, .home-v2 .interview, #team, .closing, .site-footer, .section { background-color: var(--paper); }
+.v-hero::before { background: radial-gradient(circle, rgba(179,38,61,.16) 0%, rgba(179,38,61,0) 62%) !important; }
+.closing .closing-cta { background: var(--card) !important; border: 1px solid var(--rule); }
+.v-stats-row { border-top-color: #3a3734 !important; }
+.v-lab, .vc-t, .t-who strong, .vp-row span, .vt b { color: var(--ink) !important; }
+.vc-s, .stat-src, .vc-foot, .t-who > span, .vs-lv, .vt span, .vb-num { color: var(--muted) !important; }
+.vs-lv, .vp-pill { background: var(--paper-tint) !important; border-color: var(--rule) !important; color: var(--ink-soft) !important; }
+.vs.now .vs-lv { background: var(--accent) !important; color: #fff !important; }
+.vs-ic { background: var(--card) !important; border-color: #3a3734 !important; }
+.vs.done .vs-ic { background: var(--ink) !important; border-color: var(--ink) !important; color: #121110 !important; }
+.vbar { background: var(--paper-tint) !important; } .vbar-fill { background: linear-gradient(90deg, #f2eee8, var(--accent)) !important; }
+.vpath::before { background: var(--rule) !important; }
+.bq-in { background: var(--paper-tint) !important; color: var(--ink) !important; }
+.faq summary { color: var(--ink) !important; } .faq details { border-color: var(--rule) !important; } .faq p, .price-ladder span { color: var(--ink-soft) !important; }
+.v-quotes figcaption { border-color: var(--rule) !important; }
+.v-quotes blockquote { color: var(--ink) !important; }
+.t-links a, .closing-link, .member-link, .site-footer, .site-footer a { color: var(--ink-soft) !important; border-color: #3a3734 !important; }
+.road-stop strong { color: var(--ink) !important; } .road-stop span, .road-sub { color: var(--muted) !important; }
+.road-dot { background: var(--card) !important; }
+p, .lede, .v-lede, .section-intro, .interview-text, .founder-body p { color: var(--ink-soft); }
+.interview-role { color: var(--ink) !important; }
+
+/* Logos: make dark logos light */
+.hero-recognition img, .logo-nvidia { filter: invert(1) hue-rotate(180deg) brightness(1.1); }
+.hero-recognition span { color: var(--muted) !important; }
+
+/* Modal */
+.modal { color: var(--ink) !important; } .sm-field input, .sm-field select, .sm-field textarea { background: var(--paper-tint) !important; color: var(--ink) !important; border-color: var(--rule) !important; }
+.sm-options span { background: var(--paper-tint) !important; color: var(--ink) !important; border-color: var(--rule) !important; }
+.hero-recognition img { mix-blend-mode: normal !important; }
+.road-track::before, .road-track li::before { border-color: #4a4642 !important; background: transparent; }
+.road-dot { border-color: #6b655e !important; }
+.road-stop.is-now .road-dot { background: var(--accent) !important; border-color: var(--accent) !important; }
+.hero-recognition img, .logo-nvidia { filter: brightness(0) invert(1) !important; opacity: .9; }
