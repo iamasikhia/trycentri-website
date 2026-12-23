@@ -18,3 +18,12 @@ html[data-theme="dark"] .theme-toggle .i-sun { display: block; }
 html[data-theme="dark"] .theme-toggle .i-moon { display: none; }
 .header-inner .nav { margin-left: auto; }
 @media (max-width: 760px) { .theme-toggle { margin-left: auto; margin-right: 10px; } }
+
+/* Approach page visuals in dark mode */
+html[data-theme="dark"] .perm, html[data-theme="dark"] .opt { background: var(--paper-tint) !important; border-color: #3a3734 !important; color: var(--ink-soft) !important; }
+html[data-theme="dark"] .opt-pick { border-color: var(--accent) !important; color: var(--ink) !important; }
+html[data-theme="dark"] .perm .ok { color: #6fbf87 !important; }
+html[data-theme="dark"] .feed-item { background: var(--card) !important; border-color: var(--rule) !important; box-shadow: none !important; }
+html[data-theme="dark"] .feed-item strong { color: var(--ink) !important; }
+html[data-theme="dark"] .feed-item .feed-text span { color: var(--muted) !important; }
+html[data-theme="dark"] .vis-approve .ln { background: #3a3734 !important; }
