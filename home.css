@@ -174,3 +174,38 @@
 .v-q-1 blockquote { font-size: clamp(26px, 2.3vw, 34px) !important; letter-spacing: -0.03em; font-weight: 600 !important; line-height: 1.2 !important; }
 @media (max-width: 760px) { .v-h1 { font-size: min(40px, 9.6vw) !important; } }
 .v-q-1 blockquote { font-size: clamp(28px, 2.7vw, 40px) !important; }
+
+/* ---------- Less red: keep wine for buttons and small accents only ---------- */
+h1 em, h2 em, .hero-h1 em, .v-h1 em, .road-title em, .closing-cta em, .v-model-text em { color: var(--muted) !important; }
+.v-num, .band-figure { color: var(--ink) !important; }
+.eyebrow, .team-eyebrow { color: var(--ink-soft) !important; }
+.vb-num { color: var(--muted); }
+.vb-link { color: var(--ink); }
+.vb-tools li:nth-child(3n+1) { background: var(--paper); border-color: var(--rule); color: var(--ink); }
+.member-role { color: var(--muted) !important; }
+.road-stop.is-now strong { color: var(--ink) !important; }
+
+/* ---------- Testimonials v3: equal cards, person first ---------- */
+.v-quotes { background: var(--paper-tint) !important; }
+.v-head h2 { margin-top: 16px; }
+.v-quote-grid { grid-template-columns: repeat(3, 1fr) !important; grid-template-rows: none !important; gap: 20px !important; }
+.v-quotes .v-q, .v-quotes .v-q-1 {
+  grid-row: auto !important; background: #fff !important; border: 1px solid var(--rule) !important; border-radius: 24px !important;
+  padding: 30px 30px 34px !important; display: flex; flex-direction: column; justify-content: flex-start !important; box-shadow: none !important;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.v-quotes .v-q:hover { transform: translateY(-4px); box-shadow: 0 22px 44px -28px rgba(34,28,24,.3) !important; }
+.v-quotes .quote-mark { display: none !important; }
+.v-quotes figcaption { order: -1; padding-bottom: 22px; margin-bottom: 22px; border-bottom: 1px solid var(--rule); gap: 14px !important; }
+.v-quotes .t-photo { width: 52px; height: 52px; border: 0; }
+.v-quotes .t-who { gap: 2px; }
+.v-quotes .t-who strong { font-size: 16px; color: var(--ink) !important; }
+.v-quotes .t-who > span { font-size: 13.5px; }
+.v-quotes .t-links { gap: 12px; margin-top: 4px; }
+.v-quotes .t-links a { font-size: 13px; color: var(--muted) !important; border-bottom: 1px solid var(--rule) !important; }
+.v-quotes .t-links a:hover { color: var(--ink) !important; border-color: var(--ink) !important; }
+.v-quotes blockquote, .v-quotes .v-q-1 blockquote {
+  margin: 0; font-family: var(--sans) !important; font-weight: 500 !important; font-size: 19px !important; line-height: 1.5 !important;
+  letter-spacing: -0.01em !important; color: var(--ink) !important;
+}
+@media (max-width: 1000px) { .v-quote-grid { grid-template-columns: 1fr !important; } }

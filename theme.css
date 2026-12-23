@@ -90,3 +90,5 @@ h1 em, h2 em, .hero-h1 em, .road-title em, .closing-cta em { font-style: normal 
 .hero-band .opp-title { font-size: 22px !important; }
 .testimonial blockquote, .testimonial p { font-weight: 500; letter-spacing: -0.02em; font-size: clamp(19px, 1.6vw, 23px); }
 .photo-band blockquote p { font-weight: 600 !important; }
+/* Wordmark in Figtree */
+.wordmark { font-family: "Figtree", var(--sans) !important; font-weight: 700 !important; letter-spacing: 0.02em !important; }
