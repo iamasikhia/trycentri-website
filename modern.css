@@ -444,3 +444,8 @@ h1, h2, h3, .hero-h1 { font-weight: 500; letter-spacing: -0.02em; }
   .hero-stage.gallery .media.g-d { width: min(310px, calc((100% - 680px) / 2 - 28px)) !important; }
 }
 @media (max-width: 900px) { .hero-center .hero-h1 { font-size: min(44px, 7.6vw) !important; } }
+
+/* A little more breathing room above the hero */
+@media (min-width: 1181px) { .hero { padding-top: 150px !important; } }
+@media (min-width: 901px) and (max-width: 1180px) { .hero { padding-top: 120px !important; } }
+@media (max-width: 900px) { .hero { padding-top: 72px !important; } }
