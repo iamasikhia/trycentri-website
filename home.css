@@ -300,3 +300,4 @@ h1 em, h2 em, .hero-h1 em, .v-h1 em, .road-title em, .closing-cta em, .v-model-t
 .v-hero::before { display: none !important; }
 .v-gallery { padding: 88px 0; background: var(--paper) !important; }
 html[data-theme="dark"] .v-gallery { background: var(--paper) !important; }
+.vm-w img { object-position: center 20%; }
