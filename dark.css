@@ -27,7 +27,7 @@ h1, h2, h3, .v-num, .band-figure, .founder-name, .road-title, .v-model-text, .cl
 .vs.now .vs-lv { background: var(--accent) !important; color: #fff !important; }
 .vs-ic { background: var(--card) !important; border-color: #3a3734 !important; }
 .vs.done .vs-ic { background: var(--ink) !important; border-color: var(--ink) !important; color: #121110 !important; }
-.vbar { background: var(--paper-tint) !important; } .vbar-fill { background: linear-gradient(90deg, #f2eee8, var(--accent)) !important; }
+.vbar { background: var(--paper-tint) !important; } .vbar-fill { background: var(--accent) !important; }
 .vpath::before { background: var(--rule) !important; }
 .bq-in { background: var(--paper-tint) !important; color: var(--ink) !important; }
 .faq summary { color: var(--ink) !important; } .faq details { border-color: var(--rule) !important; } .faq p, .price-ladder span { color: var(--ink-soft) !important; }
