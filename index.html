@@ -10,11 +10,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600;700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261223110732">
-  <link rel="stylesheet" href="modern.css?v=20261223110732">
-  <link rel="stylesheet" href="theme.css?v=20261223110732">
+  <link rel="stylesheet" href="styles.css?v=20261223111219">
+  <link rel="stylesheet" href="modern.css?v=20261223111219">
+  <link rel="stylesheet" href="theme.css?v=20261223111219">
+  <link rel="stylesheet" href="home.css?v=20261223111219">
 </head>
-<body>
+<body class="home-v2">
 
   <header class="site-header">
     <div class="wrap header-inner">
@@ -40,138 +41,118 @@
   <main id="top">
 
     <!-- HERO -->
-    <section class="hero">
-      <div class="wrap">
-        <div class="hero-stage gallery">
-          <figure class="media g-a" data-label="assets/images/gallery-1.jpg">
-            <img src="assets/images/gallery-1.jpg" alt="Centri AI presenting how one AI agent connects email, CRM, Zoom, documents, calendar and Slack">
-            <figcaption class="photo-tag">Paul Asikhia, Founder</figcaption>
-          </figure>
-          <figure class="media g-c" data-label="assets/images/gallery-3.jpg">
-            <img src="assets/images/gallery-3.jpg" alt="A one-to-one conversation with a business owner">
-          </figure>
-          <div class="hero-center">
-            <p class="eyebrow">AI for professional services &middot; Austin, Texas</p>
-            <h1 class="hero-h1"><span class="line">Empowering professional</span> <span class="line">service businesses</span> <span class="line">with <em>AI agents.</em></span></h1>
-            <p class="lede">Centri AI runs hands-on AI workshops, then builds AI agents that increase productivity and drive sales for your business.</p>
-            <div class="hero-actions">
-              <a href="mailto:paul@centriai.com?subject=AI%20workshop" data-session class="btn btn-solid">Join our AI workshop</a>
-              <a href="https://calendly.com/paul-centriai/ai-enablement-chat-with-centri-ai" target="_blank" rel="noopener" class="btn btn-line">Book a consultation</a>
-            </div>
-            <div class="hero-recognition">
+    <section class="v-hero">
+      <div class="wrap v-hero-grid">
+        <div class="v-hero-copy">
+          <p class="eyebrow">AI for professional services &middot; Austin, Texas</p>
+          <h1 class="v-h1"><span>Empowering professional</span> <span>service businesses</span> <span>with <em>AI agents.</em></span></h1>
+          <p class="v-lede">Centri AI runs hands-on AI workshops, then builds AI agents that increase productivity and drive sales for your business.</p>
+          <div class="hero-actions">
+            <a href="mailto:paul@centriai.com?subject=AI%20workshop" data-session class="btn btn-solid">Join our AI workshop</a>
+            <a href="https://calendly.com/paul-centriai/ai-enablement-chat-with-centri-ai" target="_blank" rel="noopener" class="btn btn-line">Book a consultation</a>
+          </div>
+          <div class="hero-recognition">
             <span>Supported by</span>
             <a href="stories/hbs-fellowship.html"><img src="assets/images/logos/harvard-business-school.png?v=2" alt="Harvard Business School" width="738" height="318"></a>
             <img class="logo-nvidia" src="assets/images/logos/nvidia-bw.png" alt="NVIDIA Inception program member" width="600" height="114">
           </div>
-          </div>
-          <figure class="media g-b" data-label="assets/images/gallery-4.jpg">
-            <img src="assets/images/gallery-4.jpg" alt="Business owners listening during a Centri AI workshop">
-            <figcaption class="photo-tag">A Centri AI workshop</figcaption>
-          </figure>
-          <figure class="media g-d" data-label="assets/images/gallery-2.jpg">
-            <img src="assets/images/gallery-2.jpg" alt="Centri AI presenting to a room of business owners">
-          </figure>
         </div>
 
-        <div class="hero-side hero-band">
-          <p class="opp-title">A growing need for agentic implementation.</p>
-          <div class="band-row">
-            <div class="band-stat">
-              <span class="band-figure">4.9M</span>
-              <span class="band-label">small professional service businesses in the U.S.</span>
-              <span class="stat-src">SBA Office of Advocacy, 2025</span>
-            </div>
-            <div class="band-stat">
-              <span class="band-figure">~2 in 3</span>
-              <span class="band-label">professional service businesses yet to adopt AI agents</span>
-              <span class="stat-src">Census BTOS, December 2025</span>
-            </div>
-            <div class="band-stat">
-              <span class="band-figure" data-count="1000" data-suffix="+">1,000+</span>
-              <span class="band-label">businesses enabled and supported by Centri AI</span>
-              <span class="stat-src">Targeting 10,000 by 2030</span>
-            </div>
+        <div class="v-hero-visual">
+          <figure class="v-photo">
+            <img src="assets/images/gallery-2.jpg" alt="Paul Asikhia leading a Centri AI workshop">
+            <figcaption>Paul Asikhia, Founder</figcaption>
+          </figure>
+          <div class="v-console" aria-label="Illustrative example of a Centri AI agent at work">
+            <div class="vc-top"><span class="vc-dot"></span><strong>Your AI agent</strong><span class="vc-live">Working</span></div>
+            <ul class="vc-feed">
+              <li class="vc-item vc-1">
+                <span class="vc-ico">&#9993;</span>
+                <div><p class="vc-t">New enquiry from Maria L.</p><p class="vc-s">Reply drafted, call slot held for Thursday</p></div>
+                <span class="vc-btn">Approve</span>
+              </li>
+              <li class="vc-item vc-2">
+                <span class="vc-ico">$</span>
+                <div><p class="vc-t">Invoice 1042 is overdue</p><p class="vc-s">Friendly reminder drafted</p></div>
+                <span class="vc-btn">Approve</span>
+              </li>
+              <li class="vc-item vc-3">
+                <span class="vc-ico">&#9742;</span>
+                <div><p class="vc-t">Call with the Lees</p><p class="vc-s">Summary saved to your CRM</p></div>
+                <span class="vc-ok">Done</span>
+              </li>
+            </ul>
+            <p class="vc-foot"><span>You approve what goes out</span><span>Illustrative example</span></p>
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- SERVICES -->
-    <section class="section" id="services">
+    <!-- STATS -->
+    <section class="v-stats">
       <div class="wrap">
-        <header class="section-head">
-          <p class="section-num">I.</p>
-          <div>
-            <h2>How we help</h2>
-          </div>
-        </header>
+        <p class="v-stats-title">A growing need for agentic implementation.</p>
+        <div class="v-stats-row">
+          <div><span class="v-num">4.9M</span><span class="v-lab">small professional service businesses in the U.S.</span><span class="stat-src">SBA Office of Advocacy, 2025</span></div>
+          <div><span class="v-num">~2 in 3</span><span class="v-lab">professional service businesses yet to adopt AI agents</span><span class="stat-src">Census BTOS, December 2025</span></div>
+          <div><span class="v-num" data-count="1000" data-suffix="+">1,000+</span><span class="v-lab">businesses enabled and supported by Centri AI</span><span class="stat-src">Targeting 10,000 by 2030</span></div>
+        </div>
+      </div>
+    </section>
 
-        <div class="svc-flow">
-          <article class="svc">
-            <div class="svc-visual vis-meter" aria-hidden="true">
-              <p class="meter-label">Example: team confidence with AI</p>
-              <div class="meter"><span class="meter-tag">Before</span><span class="meter-bar"><i style="--w:22%"></i></span><span class="meter-val">22%</span></div>
-              <div class="meter meter-after"><span class="meter-tag">After</span><span class="meter-bar"><i style="--w:91%"></i></span><span class="meter-val">91%</span></div>
-              <div class="meter-people"><span>FD</span><span>OM</span><span>ST</span><span>+4</span></div>
+    <!-- SERVICES BENTO -->
+    <section class="v-services" id="services">
+      <div class="wrap">
+        <div class="v-head">
+          <p class="eyebrow">How we help</p>
+          <h2>Training first. <em>Then agents that do the work.</em></h2>
+        </div>
+        <div class="v-bento">
+          <article class="vb vb-train">
+            <img src="assets/images/gallery-4.jpg" alt="Business owners at a Centri AI workshop" loading="lazy">
+            <div class="vb-panel">
+              <span class="vb-num">01</span>
+              <h3>Enablement training</h3>
+              <p>We train partners and their teams in effective and safe AI use, until it feels as ordinary as sending an email.</p>
             </div>
-            <span class="svc-num">01</span>
-            <h3>Enablement training</h3>
-            <p>We train partners and their teams in effective and safe AI use, until it feels as ordinary as sending an email.</p>
           </article>
-          <div class="svc-link" aria-hidden="true"><svg viewBox="0 0 60 12" preserveAspectRatio="none"><line x1="0" y1="6" x2="60" y2="6"/><circle r="3.2" cy="6"><animate attributeName="cx" from="0" to="60" dur="2.4s" repeatCount="indefinite"/></circle></svg></div>
-          <article class="svc">
-            <div class="svc-visual vis-chat" aria-hidden="true">
-              <p class="bub bub-in">Where does most of your week go?</p>
-              <p class="bub bub-out">Chasing invoices. Every Friday.</p>
-              <p class="bub bub-in">Let's start there.</p>
+          <article class="vb vb-agents">
+            <div class="vb-chat" aria-hidden="true">
+              <p class="bq bq-in">Where does most of your week go?</p>
+              <p class="bq bq-out">Chasing invoices. Every Friday.</p>
+              <p class="bq bq-in">Let&rsquo;s start there.</p>
             </div>
-            <span class="svc-num">02</span>
-            <h3>Custom AI solutions</h3>
+            <span class="vb-num">02</span>
+            <h3>Custom AI agents</h3>
             <p>We find the task that costs your team the most hours, then build an AI agent to handle it, shaped around how your business already works.</p>
           </article>
-          <div class="svc-link" aria-hidden="true"><svg viewBox="0 0 60 12" preserveAspectRatio="none"><line x1="0" y1="6" x2="60" y2="6"/><circle r="3.2" cy="6"><animate attributeName="cx" from="0" to="60" dur="2.4s" repeatCount="indefinite"/></circle></svg></div>
-          <article class="svc">
-            <div class="svc-visual vis-hub" aria-hidden="true">
-              <svg viewBox="0 0 320 190">
-                <g class="hub-lines">
-                  <path id="hl1" d="M160 95 L52 34"/><path id="hl2" d="M160 95 L268 34"/><path id="hl3" d="M160 95 L40 120"/><path id="hl4" d="M160 95 L280 120"/><path id="hl5" d="M160 95 L160 170"/>
-                </g>
-                <g class="hub-pulses">
-                  <circle r="3"><animateMotion dur="2.6s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#hl1"/></animateMotion></circle>
-                  <circle r="3"><animateMotion dur="3.1s" begin=".6s" repeatCount="indefinite"><mpath href="#hl2"/></animateMotion></circle>
-                  <circle r="3"><animateMotion dur="2.8s" begin="1.1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#hl3"/></animateMotion></circle>
-                  <circle r="3"><animateMotion dur="3.3s" begin=".3s" repeatCount="indefinite"><mpath href="#hl4"/></animateMotion></circle>
-                  <circle r="3"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#hl5"/></animateMotion></circle>
-                </g>
-                <g class="hub-tags">
-                  <g transform="translate(52 34)"><rect x="-34" y="-13" width="68" height="26" rx="13"/><text>Gmail</text></g>
-                  <g transform="translate(268 34)"><rect x="-40" y="-13" width="80" height="26" rx="13"/><text>Calendar</text></g>
-                  <g transform="translate(40 120)"><rect x="-32" y="-13" width="64" height="26" rx="13"/><text>CRM</text></g>
-                  <g transform="translate(280 120)"><rect x="-34" y="-13" width="68" height="26" rx="13"/><text>Slack</text></g>
-                  <g transform="translate(160 170)"><rect x="-48" y="-13" width="96" height="26" rx="13"/><text>QuickBooks</text></g>
-                </g>
-                <circle class="hub-ring" cx="160" cy="95" r="30"/>
-                <circle class="hub-core" cx="160" cy="95" r="22"/>
-                <g transform="translate(160 95) scale(.12)" class="hub-mark"><polygon points="-3,-105.2 -89.6,-55.2 -3,-5.2"/><polygon points="3,-105.2 89.6,-55.2 3,-5.2"/><polygon points="-92.6,-50 -92.6,50 -6,0"/><polygon points="-89.6,55.2 -3,105.2 -3,5.2"/><polygon points="3,105.2 89.6,55.2 3,5.2"/></g>
-              </svg>
-            </div>
-            <span class="svc-num">03</span>
+          <article class="vb vb-int">
+            <ul class="vb-tools" aria-hidden="true"><li>Gmail</li><li>Outlook</li><li>QuickBooks</li><li>HubSpot</li><li>Calendly</li><li>Slack</li><li>Clio</li><li>Notion</li></ul>
+            <span class="vb-num">03</span>
             <h3>Integration</h3>
             <p>We connect AI to the systems you rely on every day, so the work happens where your team already is.</p>
           </article>
+          <a class="vb vb-steps" href="approach.html">
+            <span class="vb-num">How an engagement runs</span>
+            <ol><li><b>Listen</b><span>Week 1</span></li><li><b>Build</b><span>Weeks 2&ndash;4</span></li><li><b>Teach</b><span>Weeks 4&ndash;5</span></li><li><b>Enable</b><span>Handover</span></li></ol>
+            <span class="vb-link">See our approach <span aria-hidden="true">&rarr;</span></span>
+          </a>
+          <a class="vb vb-platform" href="platform.html">
+            <span class="vb-badge">Coming soon</span>
+            <h3>The Centri platform</h3>
+            <p>Assess, implement and safely operate AI agents, with human approval, data controls and measured results built in.</p>
+            <span class="vb-link">Learn more <span aria-hidden="true">&rarr;</span></span>
+          </a>
         </div>
-        <p class="section-more"><a href="approach.html">See how an engagement runs <span aria-hidden="true">&rarr;</span></a></p>
-        <p class="section-more"><a href="platform.html">Coming soon: the Centri platform <span aria-hidden="true">&rarr;</span></a></p>
       </div>
     </section>
 
     <!-- TESTIMONIALS -->
-    <section class="testimonials" id="testimonials">
+    <section class="v-quotes" id="testimonials">
       <div class="wrap">
-        <p class="eyebrow eyebrow-light">In their words</p>
-        <div class="testimonial-grid">
-          <figure class="testimonial">
+        <div class="v-head"><p class="eyebrow">In their words</p></div>
+        <div class="v-quote-grid">
+          <figure class="testimonial v-q v-q-1">
             <span class="quote-mark" aria-hidden="true">&ldquo;</span>
             <blockquote>The systems built by Paul really helped drive sales and reduce the manual work done by me and my head of sales, Joe.</blockquote>
             <figcaption class="has-photo">
@@ -182,8 +163,7 @@
                 <span class="t-links"><a href="https://airwayinnovations.com" target="_blank" rel="noopener">airwayinnovations.com</a><a href="https://www.linkedin.com/in/paulfehrenbacher/" target="_blank" rel="noopener" aria-label="Paul on LinkedIn">LinkedIn</a></span>
               </span>
             </figcaption>
-          </figure>
-          <figure class="testimonial">
+          </figure><figure class="testimonial v-q v-q-2">
             <span class="quote-mark" aria-hidden="true">&ldquo;</span>
             <blockquote>Paul provided a way for me to communicate faster with my customers and never miss inbound leads coming into my business.</blockquote>
             <figcaption class="has-photo">
@@ -194,8 +174,7 @@
                 <span class="t-links"><a href="https://indyeve.com" target="_blank" rel="noopener">indyeve.com</a><a href="https://www.linkedin.com/in/evekeller/" target="_blank" rel="noopener" aria-label="Eve Keller on LinkedIn">LinkedIn</a></span>
               </span>
             </figcaption>
-          </figure>
-          <figure class="testimonial">
+          </figure><figure class="testimonial v-q v-q-3">
             <span class="quote-mark" aria-hidden="true">&ldquo;</span>
             <blockquote>As an e-commerce business providing food products to businesses, Paul helped us use scraping tools to find new vendors for our business.</blockquote>
             <figcaption class="has-photo">
@@ -211,7 +190,18 @@
       </div>
     </section>
 
-    <!-- INTERVIEW -->
+    <!-- MODEL + PHOTO STRIP -->
+    <section class="v-model">
+      <div class="wrap">
+        <p class="eyebrow">Our model</p>
+        <p class="v-model-text">We analyze where your money goes and how your team works, then use AI to cut <em>the costs and manual work holding you back.</em></p>
+      </div>
+      <div class="v-strip" aria-label="Photos from Centri AI workshops and events">
+        <ul class="v-strip-track"><li><img src="assets/images/gallery-1.jpg" alt="Paul presenting how one AI agent connects a business's tools" loading="lazy"></li><li><img src="assets/images/gallery-4.jpg" alt="Business owners at a Centri AI workshop" loading="lazy"></li><li><img src="assets/images/stories/austin-expo/expo-2.jpg" alt="Talking with a business owner at the Austin Small Business Expo" loading="lazy"></li><li><img src="assets/images/gallery-3.jpg" alt="A one-to-one conversation with a business owner" loading="lazy"></li><li><img src="assets/images/stories/austin-expo/expo-4.jpg" alt="At the Austin Small Business Expo" loading="lazy"></li><li><img src="assets/images/gallery-2.jpg" alt="A Centri AI workshop" loading="lazy"></li><li><img src="assets/images/stories/austin-expo/expo-1.jpg" alt="Meeting business owners in Austin" loading="lazy"></li><li><img src="assets/images/stories/prompt-a-thon/students.jpg" alt="The Centri AI prompt-a-thon" loading="lazy"></li></ul>
+        <ul class="v-strip-track" aria-hidden="true"><li><img src="assets/images/gallery-1.jpg" alt="" loading="lazy"></li><li><img src="assets/images/gallery-4.jpg" alt="" loading="lazy"></li><li><img src="assets/images/stories/austin-expo/expo-2.jpg" alt="" loading="lazy"></li><li><img src="assets/images/gallery-3.jpg" alt="" loading="lazy"></li><li><img src="assets/images/stories/austin-expo/expo-4.jpg" alt="" loading="lazy"></li><li><img src="assets/images/gallery-2.jpg" alt="" loading="lazy"></li><li><img src="assets/images/stories/austin-expo/expo-1.jpg" alt="" loading="lazy"></li><li><img src="assets/images/stories/prompt-a-thon/students.jpg" alt="" loading="lazy"></li></ul>
+      </div>
+    </section>
+
     <section class="interview interview-compact" id="interview">
       <div class="wrap">
         <div class="interview-head">
@@ -257,23 +247,6 @@
       </div>
     </section>
 
-    
-
-    <!-- PHOTO BAND -->
-    <section class="photo-band">
-      <img src="assets/images/gallery-2.jpg" alt="" loading="lazy">
-      <div class="wrap">
-        <blockquote>
-          <p class="pb-label">Our model</p>
-          <p class="pb-lines"><span>We analyze where your money goes</span> <span>and how your team works, then use AI to cut</span> <span>the costs and manual work holding you back.</span></p>
-        </blockquote>
-      </div>
-    </section>
-
-    
-
-    <!-- TEAM -->
-    <!-- To add a team member: copy one <article class="member"> block and update the photo, name, role, bio and link. -->
     <section class="section" id="team">
       <div class="wrap">
         <header class="section-head">
@@ -310,13 +283,6 @@
       </div>
     </section>
 
-    <!-- RESPONSIBLE AI -->
-    
-
-    <!-- To add a story: copy a page in stories/, then copy one <article class="story-card"> below (newest first). The scroller and counter update automatically. -->
-    
-
-    <!-- FAQ -->
     <section class="section section-tint" id="faq">
       <div class="wrap faq-grid">
         <header class="section-head section-head-stack">
@@ -354,7 +320,6 @@
       </div>
     </section>
 
-    <!-- CLOSING CTA -->
     <section class="closing" id="get-started">
       <div class="wrap">
         <div class="testimonial-cta closing-cta">
@@ -445,6 +410,6 @@
     </div>
   </dialog>
 
-  <script src="main.js?v=20261223110732"></script>
+  <script src="main.js?v=20261223111219"></script>
 </body>
 </html>
