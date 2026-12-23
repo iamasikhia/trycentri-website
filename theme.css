@@ -1,0 +1,86 @@
+/* Theme: warm editorial. Cream paper, serif headlines, wine accents, no dark bands. */
+:root {
+  --paper: #fbf7f1;
+  --paper-tint: #f4ede3;
+  --ink: #221c18;
+  --ink-soft: #4b423b;
+  --muted: #8a7e73;
+  --rule: #e7ddcf;
+  --accent: #8c1d2f;
+  --accent-light: #8c1d2f;
+  --blush: #f5e3de;
+  --card: #ffffff;
+  --display: "Instrument Serif", "EB Garamond", Georgia, serif;
+}
+body { background: var(--paper); color: var(--ink); }
+
+/* Headlines: serif, with italic wine accents */
+h1, h2, .hero-h1, .road-title, .founder-name, .closing-cta p, .photo-band blockquote p, .opp-title, .page-intro h1 {
+  font-family: var(--display) !important; font-weight: 400 !important; letter-spacing: -0.01em !important;
+}
+h1, .hero-h1 { line-height: 1.02 !important; }
+h2 { line-height: 1.04; font-size: clamp(40px, 4.6vw, 64px); }
+h3 { font-weight: 500; letter-spacing: -0.02em; }
+h1 em, h2 em, .hero-h1 em, .road-title em, .closing-cta em { font-style: italic !important; color: var(--accent) !important; }
+.hero-center .hero-h1 { font-size: clamp(46px, 4.5vw, 66px) !important; }
+@media (max-width: 900px) { .hero-center .hero-h1 { font-size: min(50px, 9vw) !important; } }
+
+/* Labels: small pills instead of mono caps */
+.eyebrow, .team-eyebrow, .pb-label {
+  display: inline-flex; align-items: center; gap: 8px; font-family: var(--sans) !important;
+  font-size: 12px !important; font-weight: 600 !important; letter-spacing: .08em !important; text-transform: uppercase;
+  color: var(--accent) !important; background: var(--card); border: 1px solid var(--rule); border-radius: 999px; padding: 7px 14px;
+}
+.eyebrow::before, .team-eyebrow::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.photo-band .pb-label { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.3); color: #fff !important; }
+.stat-src, .svc-num, .step-time { font-family: var(--sans) !important; letter-spacing: .02em !important; color: var(--muted) !important; }
+
+/* Header */
+.site-header { background: rgba(251,247,241,.88) !important; backdrop-filter: blur(12px); border-bottom: 1px solid var(--rule) !important; }
+
+/* Buttons: wine */
+.btn-solid, .nav-cta, .sm-submit { background: var(--accent) !important; color: #fff !important; border-color: var(--accent) !important; }
+.btn-solid:hover, .nav-cta:hover { background: #6e1524 !important; }
+.btn-line { background: var(--card); border-color: var(--rule) !important; }
+.btn-go { background: var(--accent) !important; border-color: var(--accent) !important; }
+
+/* Stats */
+.band-figure { font-family: var(--display) !important; font-weight: 400 !important; color: var(--accent) !important; letter-spacing: -0.01em !important; }
+.hero-band .opp-title { font-size: 26px !important; text-transform: none !important; letter-spacing: 0 !important; color: var(--ink) !important; }
+.band-row, .band-stat { border-color: var(--rule) !important; }
+
+/* Cards: white, soft */
+.svc-visual, .pr-vis, .road, .model-card, .sessions-card, .poster-card, .faq-item, .story-card {
+  background: var(--card) !important; border: 1px solid var(--rule) !important; border-radius: 22px !important;
+  box-shadow: 0 1px 2px rgba(34,28,24,.04), 0 12px 32px -18px rgba(34,28,24,.18);
+}
+.svc-visual::after { display: none !important; }
+.section-tint { background: var(--paper-tint) !important; }
+
+/* Testimonials: light blush instead of black */
+.testimonials { background: var(--blush) !important; color: var(--ink) !important; }
+.testimonials .eyebrow, .testimonials .section-label { color: var(--accent) !important; }
+.testimonial { background: var(--card); border-radius: 22px !important; border: 0 !important; box-shadow: 0 12px 32px -20px rgba(34,28,24,.25); }
+.testimonial blockquote, .testimonial p { color: var(--ink) !important; font-family: var(--display); font-size: clamp(22px, 1.9vw, 27px); line-height: 1.3; }
+.testimonial .t-who > span, .testimonial figcaption span { color: var(--muted) !important; }
+.testimonial figcaption strong, .testimonial figcaption b { color: var(--ink) !important; }
+.testimonial figcaption a { color: var(--accent) !important; border-bottom-color: rgba(140,29,47,.3) !important; }
+.quote-mark { color: var(--accent) !important; }
+.testimonials [class*="grid"], .testimonials .t-grid { gap: 20px; }
+.testimonials * { border-color: transparent; }
+
+/* Closing: rounded blush card instead of black band */
+.closing { background: var(--paper) !important; color: var(--ink) !important; padding: 40px 0 72px !important; }
+.closing .closing-cta { background: var(--blush) !important; border-radius: 32px !important; padding: 56px clamp(28px, 5vw, 72px) !important; }
+.closing-cta p { color: var(--ink) !important; font-size: clamp(32px, 3.4vw, 48px) !important; }
+.closing .btn-light { background: var(--accent) !important; color: #fff !important; border-color: var(--accent) !important; }
+.closing-link { color: var(--ink) !important; }
+
+/* Footer */
+.site-footer { background: var(--paper); border-top: 1px solid var(--rule); color: var(--muted); }
+
+/* Hero photos: rounder, warmer shadow */
+.hero-gallery figure img, .hero figure img { border-radius: 20px !important; }
+.testimonial { padding: 36px 34px 40px !important; }
+.photo-band blockquote p.pb-label, .photo-band .pb-label { font-family: var(--sans) !important; font-size: 12px !important; line-height: 1 !important; }
+@media (max-width: 600px) { .eyebrow, .team-eyebrow { font-size: 10px !important; letter-spacing: .05em !important; padding: 6px 11px; white-space: nowrap; } }
