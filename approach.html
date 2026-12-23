@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script>(function(){try{var t=localStorage.getItem('centri-theme')||'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
+
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How we work | Centri AI</title>
   <meta name="description" content="How a Centri AI engagement runs, the Business Brain we build, and the principles we follow to keep AI safe for professional service businesses.">
@@ -10,9 +12,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600;700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261223122423">
-  <link rel="stylesheet" href="modern.css?v=20261223122423">
-  <link rel="stylesheet" href="theme.css?v=20261223122423">
+  <link rel="stylesheet" href="styles.css?v=20261223122644">
+  <link rel="stylesheet" href="modern.css?v=20261223122644">
+  <link rel="stylesheet" href="theme.css?v=20261223122644">
+  <link rel="stylesheet" href="dark.css?v=20261223122843">
 </head>
 <body class="subpage">
 
@@ -30,6 +33,10 @@
         <a href="index.html#faq">Questions</a>
         <a href="mailto:paul@centriai.com?subject=AI%20workshop" data-session class="nav-cta">Join our AI workshop</a>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode" title="Light / dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+      </button>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
         <span></span><span></span>
       </button>
@@ -378,6 +385,7 @@
     </div>
   </dialog>
 
-  <script src="main.js?v=20261223122423"></script>
+  <script src="main.js?v=20261223122644"></script>
+  <script>document.querySelectorAll('.theme-toggle').forEach(function(b){b.addEventListener('click',function(){var h=document.documentElement,t=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',t);try{localStorage.setItem('centri-theme',t);}catch(e){}});});</script>
 </body>
 </html>

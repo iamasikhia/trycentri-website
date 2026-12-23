@@ -1,53 +1,20 @@
-/* Dark mode trial */
-:root {
+/* Dark mode trial */html[data-theme="dark"] {
   --paper: #121110; --paper-tint: #1a1917; --ink: #f2eee8; --ink-soft: #c8c1b7; --muted: #918a80; --rule: #2d2b28;
   --card: #1d1c1a; --blush: #221a1b; --accent: #b3263d; --accent-light: #e9a3ad;
-}
-html, body { background: var(--paper) !important; color: var(--ink) !important; }
-.site-header { background: rgba(18,17,16,.88) !important; border-bottom-color: var(--rule) !important; }
-.wordmark, .nav a, h1, h2, h3, p, li, summary, figcaption, strong, b, dt, dd, blockquote { color: inherit; }
-h1, h2, h3, .v-num, .band-figure, .founder-name, .road-title, .v-model-text, .closing-cta p, .vb h3 { color: var(--ink) !important; }
-.nav a { color: var(--ink-soft) !important; } .nav a:hover { color: var(--ink) !important; }
-.nav-cta, .btn-solid, .closing .btn-light, .sm-submit { background: var(--accent) !important; border-color: var(--accent) !important; color: #fff !important; }
-.btn-line, .btn-mini { background: transparent !important; color: var(--ink) !important; border-color: #3a3734 !important; }
-.eyebrow, .team-eyebrow { background: var(--card) !important; border-color: var(--rule) !important; color: var(--ink-soft) !important; }
+}html[data-theme="dark"], html[data-theme="dark"] body { background: var(--paper) !important; color: var(--ink) !important; }html[data-theme="dark"] .site-header { background: rgba(18,17,16,.88) !important; border-bottom-color: var(--rule) !important; }html[data-theme="dark"] .wordmark, html[data-theme="dark"] .nav a, html[data-theme="dark"] h1, html[data-theme="dark"] h2, html[data-theme="dark"] h3, html[data-theme="dark"] p, html[data-theme="dark"] li, html[data-theme="dark"] summary, html[data-theme="dark"] figcaption, html[data-theme="dark"] strong, html[data-theme="dark"] b, html[data-theme="dark"] dt, html[data-theme="dark"] dd, html[data-theme="dark"] blockquote { color: inherit; }html[data-theme="dark"] h1, html[data-theme="dark"] h2, html[data-theme="dark"] h3, html[data-theme="dark"] .v-num, html[data-theme="dark"] .band-figure, html[data-theme="dark"] .founder-name, html[data-theme="dark"] .road-title, html[data-theme="dark"] .v-model-text, html[data-theme="dark"] .closing-cta p, html[data-theme="dark"] .vb h3 { color: var(--ink) !important; }html[data-theme="dark"] .nav a { color: var(--ink-soft) !important; }html[data-theme="dark"] .nav a:hover { color: var(--ink) !important; }html[data-theme="dark"] .nav-cta, html[data-theme="dark"] .btn-solid, html[data-theme="dark"] .closing .btn-light, html[data-theme="dark"] .sm-submit { background: var(--accent) !important; border-color: var(--accent) !important; color: #fff !important; }html[data-theme="dark"] .btn-line, html[data-theme="dark"] .btn-mini { background: transparent !important; color: var(--ink) !important; border-color: #3a3734 !important; }html[data-theme="dark"] .eyebrow, html[data-theme="dark"] .team-eyebrow { background: var(--card) !important; border-color: var(--rule) !important; color: var(--ink-soft) !important; }
 
-/* Cards and surfaces */
-.v-console, .vb, .v-quotes .v-q, .v-quotes .v-q-1, .vp-row, .road, .svc-visual, .pr-vis, .model-card, .faq-item, .story-card, .vm figcaption,
-.v-photo figcaption, .vb-panel, .testimonial, .poster-card, .sessions-card, .chips li, .vb-tools li, .modal, .page-intro { background: var(--card) !important; border-color: var(--rule) !important; color: var(--ink) !important; }
-.vb-panel { background: rgba(29,28,26,.94) !important; }
-.v-services, .v-model, .v-quotes, .section-tint, #faq { background: var(--paper-tint) !important; }
-.v-stats, .v-hero, .home-v2 .interview, #team, .closing, .site-footer, .section { background-color: var(--paper); }
-.v-hero::before { background: radial-gradient(circle, rgba(179,38,61,.16) 0%, rgba(179,38,61,0) 62%) !important; }
-.closing .closing-cta { background: var(--card) !important; border: 1px solid var(--rule); }
-.v-stats-row { border-top-color: #3a3734 !important; }
-.v-lab, .vc-t, .t-who strong, .vp-row span, .vt b { color: var(--ink) !important; }
-.vc-s, .stat-src, .vc-foot, .t-who > span, .vs-lv, .vt span, .vb-num { color: var(--muted) !important; }
-.vs-lv, .vp-pill { background: var(--paper-tint) !important; border-color: var(--rule) !important; color: var(--ink-soft) !important; }
-.vs.now .vs-lv { background: var(--accent) !important; color: #fff !important; }
-.vs-ic { background: var(--card) !important; border-color: #3a3734 !important; }
-.vs.done .vs-ic { background: var(--ink) !important; border-color: var(--ink) !important; color: #121110 !important; }
-.vbar { background: var(--paper-tint) !important; } .vbar-fill { background: var(--accent) !important; }
-.vpath::before { background: var(--rule) !important; }
-.bq-in { background: var(--paper-tint) !important; color: var(--ink) !important; }
-.faq summary { color: var(--ink) !important; } .faq details { border-color: var(--rule) !important; } .faq p, .price-ladder span { color: var(--ink-soft) !important; }
-.v-quotes figcaption { border-color: var(--rule) !important; }
-.v-quotes blockquote { color: var(--ink) !important; }
-.t-links a, .closing-link, .member-link, .site-footer, .site-footer a { color: var(--ink-soft) !important; border-color: #3a3734 !important; }
-.road-stop strong { color: var(--ink) !important; } .road-stop span, .road-sub { color: var(--muted) !important; }
-.road-dot { background: var(--card) !important; }
-p, .lede, .v-lede, .section-intro, .interview-text, .founder-body p { color: var(--ink-soft); }
-.interview-role { color: var(--ink) !important; }
+/* Cards and surfaces */html[data-theme="dark"] .v-console, html[data-theme="dark"] .vb, html[data-theme="dark"] .v-quotes .v-q, html[data-theme="dark"] .v-quotes .v-q-1, html[data-theme="dark"] .vp-row, html[data-theme="dark"] .road, html[data-theme="dark"] .svc-visual, html[data-theme="dark"] .pr-vis, html[data-theme="dark"] .model-card, html[data-theme="dark"] .faq-item, html[data-theme="dark"] .story-card, html[data-theme="dark"] .vm figcaption, html[data-theme="dark"] .v-photo figcaption, html[data-theme="dark"] .vb-panel, html[data-theme="dark"] .testimonial, html[data-theme="dark"] .poster-card, html[data-theme="dark"] .sessions-card, html[data-theme="dark"] .chips li, html[data-theme="dark"] .vb-tools li, html[data-theme="dark"] .modal, html[data-theme="dark"] .page-intro { background: var(--card) !important; border-color: var(--rule) !important; color: var(--ink) !important; }html[data-theme="dark"] .vb-panel { background: rgba(29,28,26,.94) !important; }html[data-theme="dark"] .v-services, html[data-theme="dark"] .v-model, html[data-theme="dark"] .v-quotes, html[data-theme="dark"] .section-tint, html[data-theme="dark"] #faq { background: var(--paper-tint) !important; }html[data-theme="dark"] .v-stats, html[data-theme="dark"] .v-hero, html[data-theme="dark"] .home-v2 .interview, html[data-theme="dark"] #team, html[data-theme="dark"] .closing, html[data-theme="dark"] .site-footer, html[data-theme="dark"] .section { background-color: var(--paper); }html[data-theme="dark"] .v-hero::before { background: radial-gradient(circle, rgba(179,38,61,.16) 0%, rgba(179,38,61,0) 62%) !important; }html[data-theme="dark"] .closing .closing-cta { background: var(--card) !important; border: 1px solid var(--rule); }html[data-theme="dark"] .v-stats-row { border-top-color: #3a3734 !important; }html[data-theme="dark"] .v-lab, html[data-theme="dark"] .vc-t, html[data-theme="dark"] .t-who strong, html[data-theme="dark"] .vp-row span, html[data-theme="dark"] .vt b { color: var(--ink) !important; }html[data-theme="dark"] .vc-s, html[data-theme="dark"] .stat-src, html[data-theme="dark"] .vc-foot, html[data-theme="dark"] .t-who > span, html[data-theme="dark"] .vs-lv, html[data-theme="dark"] .vt span, html[data-theme="dark"] .vb-num { color: var(--muted) !important; }html[data-theme="dark"] .vs-lv, html[data-theme="dark"] .vp-pill { background: var(--paper-tint) !important; border-color: var(--rule) !important; color: var(--ink-soft) !important; }html[data-theme="dark"] .vs.now .vs-lv { background: var(--accent) !important; color: #fff !important; }html[data-theme="dark"] .vs-ic { background: var(--card) !important; border-color: #3a3734 !important; }html[data-theme="dark"] .vs.done .vs-ic { background: var(--ink) !important; border-color: var(--ink) !important; color: #121110 !important; }html[data-theme="dark"] .vbar { background: var(--paper-tint) !important; }html[data-theme="dark"] .vbar-fill { background: var(--accent) !important; }html[data-theme="dark"] .vpath::before { background: var(--rule) !important; }html[data-theme="dark"] .bq-in { background: var(--paper-tint) !important; color: var(--ink) !important; }html[data-theme="dark"] .faq summary { color: var(--ink) !important; }html[data-theme="dark"] .faq details { border-color: var(--rule) !important; }html[data-theme="dark"] .faq p, html[data-theme="dark"] .price-ladder span { color: var(--ink-soft) !important; }html[data-theme="dark"] .v-quotes figcaption { border-color: var(--rule) !important; }html[data-theme="dark"] .v-quotes blockquote { color: var(--ink) !important; }html[data-theme="dark"] .t-links a, html[data-theme="dark"] .closing-link, html[data-theme="dark"] .member-link, html[data-theme="dark"] .site-footer, html[data-theme="dark"] .site-footer a { color: var(--ink-soft) !important; border-color: #3a3734 !important; }html[data-theme="dark"] .road-stop strong { color: var(--ink) !important; }html[data-theme="dark"] .road-stop span, html[data-theme="dark"] .road-sub { color: var(--muted) !important; }html[data-theme="dark"] .road-dot { background: var(--card) !important; }html[data-theme="dark"] p, html[data-theme="dark"] .lede, html[data-theme="dark"] .v-lede, html[data-theme="dark"] .section-intro, html[data-theme="dark"] .interview-text, html[data-theme="dark"] .founder-body p { color: var(--ink-soft); }html[data-theme="dark"] .interview-role { color: var(--ink) !important; }
 
-/* Logos: make dark logos light */
-.hero-recognition img, .logo-nvidia { filter: invert(1) hue-rotate(180deg) brightness(1.1); }
-.hero-recognition span { color: var(--muted) !important; }
+/* Logos: make dark logos light */html[data-theme="dark"] .hero-recognition img, html[data-theme="dark"] .logo-nvidia { filter: invert(1) hue-rotate(180deg) brightness(1.1); }html[data-theme="dark"] .hero-recognition span { color: var(--muted) !important; }
 
-/* Modal */
-.modal { color: var(--ink) !important; } .sm-field input, .sm-field select, .sm-field textarea { background: var(--paper-tint) !important; color: var(--ink) !important; border-color: var(--rule) !important; }
-.sm-options span { background: var(--paper-tint) !important; color: var(--ink) !important; border-color: var(--rule) !important; }
-.hero-recognition img { mix-blend-mode: normal !important; }
-.road-track::before, .road-track li::before { border-color: #4a4642 !important; background: transparent; }
-.road-dot { border-color: #6b655e !important; }
-.road-stop.is-now .road-dot { background: var(--accent) !important; border-color: var(--accent) !important; }
-.hero-recognition img, .logo-nvidia { filter: brightness(0) invert(1) !important; opacity: .9; }
+/* Modal */html[data-theme="dark"] .modal { color: var(--ink) !important; }html[data-theme="dark"] .sm-field input, html[data-theme="dark"] .sm-field select, html[data-theme="dark"] .sm-field textarea { background: var(--paper-tint) !important; color: var(--ink) !important; border-color: var(--rule) !important; }html[data-theme="dark"] .sm-options span { background: var(--paper-tint) !important; color: var(--ink) !important; border-color: var(--rule) !important; }html[data-theme="dark"] .hero-recognition img { mix-blend-mode: normal !important; }html[data-theme="dark"] .road-track::before, html[data-theme="dark"] .road-track li::before { border-color: #4a4642 !important; background: transparent; }html[data-theme="dark"] .road-dot { border-color: #6b655e !important; }html[data-theme="dark"] .road-stop.is-now .road-dot { background: var(--accent) !important; border-color: var(--accent) !important; }html[data-theme="dark"] .hero-recognition img, html[data-theme="dark"] .logo-nvidia { filter: brightness(0) invert(1) !important; opacity: .9; }
+
+/* Theme toggle */
+.theme-toggle { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--rule); background: transparent; color: var(--ink); cursor: pointer; margin-left: 18px; flex: none; transition: background .2s ease; }
+.theme-toggle:hover { background: var(--paper-tint); }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .i-sun { display: none; }
+html[data-theme="dark"] .theme-toggle .i-sun { display: block; }
+html[data-theme="dark"] .theme-toggle .i-moon { display: none; }
+.header-inner .nav { margin-left: auto; }
+@media (max-width: 760px) { .theme-toggle { margin-left: auto; margin-right: 10px; } }
