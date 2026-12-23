@@ -294,3 +294,4 @@ h1 em, h2 em, .hero-h1 em, .v-h1 em, .road-title em, .closing-cta em, .v-model-t
 .v-path .vc-s { font-size: 12px; }
 @media (max-width: 760px) { .v-path { width: 100%; right: 0; bottom: 0; } }
 .v-head h2 { font-size: clamp(30px, 3.4vw, 48px) !important; line-height: 1.1 !important; max-width: 24ch; }
+.vbar-fill { background: var(--accent) !important; }
